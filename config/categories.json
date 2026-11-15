@@ -9,7 +9,10 @@
       "name": "影片和音樂",
       "icon": "🎬",
       "desc": "AI 生成影片、配樂、配音與影音編輯工具",
-      "queries": ["ai video generation", "ai music generation"],
+      "queries": [
+        "ai video generation",
+        "ai music generation"
+      ],
       "min_stars_top": 150,
       "min_stars_new": 15
     },
@@ -18,7 +21,10 @@
       "name": "AI Agent 類",
       "icon": "🤖",
       "desc": "Agent 框架、MCP 伺服器、自動化工作流程",
-      "queries": ["ai agent framework", "mcp server ai"],
+      "queries": [
+        "ai agent framework",
+        "mcp server ai"
+      ],
       "min_stars_top": 200,
       "min_stars_new": 20
     },
@@ -27,7 +33,10 @@
       "name": "寫小說和故事",
       "icon": "✍️",
       "desc": "AI 小說創作、故事生成、文字冒險與劇本工具",
-      "queries": ["ai novel writing", "ai story generator"],
+      "queries": [
+        "ai novel writing",
+        "ai story generator"
+      ],
       "min_stars_top": 100,
       "min_stars_new": 10
     },
@@ -36,8 +45,11 @@
       "name": "AI 文獻探討",
       "icon": "📚",
       "desc": "文獻回顧、論文閱讀助理、學術寫作與引用工具",
-      "queries": ["ai literature review", "ai paper reading assistant"],
-      "min_stars_top": 100,
+      "queries": [
+        "ai literature review",
+        "ai research assistant"
+      ],
+      "min_stars_top": 50,
       "min_stars_new": 10
     },
     {
@@ -45,7 +57,10 @@
       "name": "實用 AI 最新技能",
       "icon": "🛠️",
       "desc": "Awesome 清單、實用技能包、開發者生產力工具",
-      "queries": ["awesome llm tools", "ai agent skill"],
+      "queries": [
+        "awesome llm tools",
+        "ai agent skill"
+      ],
       "min_stars_top": 300,
       "min_stars_new": 30
     }
