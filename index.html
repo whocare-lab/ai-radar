@@ -1,4 +1,649 @@
-x / OpenClaw / WorkBuddy …</p>
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>石頭哥的 AI 雷達｜每週精選 GitHub AI 專案</title>
+<meta name="description" content="每週自動掃描 GitHub，把最實用、最新、最多星星的 AI 專案分門別類：影片和音樂、AI Agent、寫小說和故事、AI 文獻探討、實用 AI 最新技能。">
+<style>
+:root{--ink:#1f2328;--muted:#667085;--bg:#f7f5f0;--card:#ffffff;--line:#e7e2d8;--accent:#c2410c;--accent-soft:#fff1e8;--up:#15803d}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line);background:linear-gradient(180deg,#fffdf8, var(--bg))}
+.badge{display:inline-block;background:var(--accent-soft);color:var(--accent);font-size:.8rem;font-weight:600;padding:4px 12px;border-radius:999px;margin:32px 0 12px}
+h1{font-size:2rem;letter-spacing:.02em}
+.sub{color:var(--muted);margin:8px 0 20px;max-width:640px}
+.stats{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:24px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 16px;font-size:.88rem;color:var(--muted)}
+.stat b{color:var(--ink);font-size:1.05rem}
+nav{display:flex;flex-wrap:wrap;gap:10px;padding-bottom:28px}
+.pill{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 16px;text-decoration:none;color:var(--ink);font-size:.92rem;transition:.15s}
+.pill:hover{border-color:var(--accent);color:var(--accent)}
+section.cat{padding:36px 0 8px;border-top:1px dashed var(--line);margin-top:28px}
+h2{font-size:1.5rem;display:flex;align-items:center;gap:10px}
+.cat-icon{font-size:1.4rem}
+.cat-desc{color:var(--muted);margin:4px 0 18px}
+h3{font-size:1rem;color:var(--accent);margin:22px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;display:block;text-decoration:none;color:inherit;transition:.15s;position:relative}
+.card:hover{border-color:var(--accent);box-shadow:0 4px 14px rgba(194,65,12,.08);transform:translateY(-2px)}
+.card-head{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.repo-name{font-weight:700;font-size:.95rem;word-break:break-all}
+.repo-name::first-letter{color:var(--accent)}
+.stars{white-space:nowrap;font-size:.85rem;color:#92400e;font-weight:600}
+.delta{position:absolute;top:14px;right:14px;font-size:.72rem;font-weight:700}
+.card-head{padding-right:64px}
+.delta.up{color:var(--up)}
+.delta.down{color:#b91c1c}
+.desc{font-size:.86rem;color:var(--muted);margin:8px 0 10px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:.72rem;background:#f1efe9;border-radius:6px;padding:2px 8px;color:#55503f}
+.chip.lang{background:#e8eefc;color:#1d4ed8;font-weight:600}
+.empty{color:var(--muted);font-size:.9rem;padding:8px 0}
+.draft-box{margin:40px 0;background:var(--accent-soft);border:1px solid #f5cdb5;border-radius:12px;padding:20px;text-align:center}
+.draft-link{color:var(--accent);font-weight:700;text-decoration:none;font-size:1.02rem}
+.draft-link:hover{text-decoration:underline}
+footer{border-top:1px solid var(--line);margin-top:48px;padding:28px 0 48px;color:var(--muted);font-size:.85rem;text-align:center}
+footer a{color:var(--accent);text-decoration:none}
+@media (max-width:640px){h1{font-size:1.5rem}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<span class="badge">🛰 每週一 08:00 自動更新</span>
+<h1>石頭哥的 AI 雷達</h1>
+<p class="sub">每週自動掃描 GitHub，把最實用、最新、最多星星的 AI 專案分門別類。一頁滑完，不用註冊、不用錢。</p>
+<div class="stats">
+<span class="stat">收錄專案 <b>71</b></span>
+<span class="stat">分類 <b>5</b></span>
+<span class="stat">更新時間 <b>2026-11-15 23:37</b></span>
+<span class="stat">資料來源 <b>GitHub Search API</b></span>
+</div>
+<nav><a class="pill" href="#video-music">🎬 影片和音樂</a><a class="pill" href="#ai-agent">🤖 AI Agent 類</a><a class="pill" href="#story">✍️ 寫小說和故事</a><a class="pill" href="#literature">📚 AI 文獻探討</a><a class="pill" href="#skills">🛠️ 實用 AI 最新技能</a></nav>
+</div></header>
+<main class="wrap">
+<section id="video-music" class="cat">
+  <h2><span class="cat-icon">🎬</span>影片和音樂</h2>
+  <p class="cat-desc">AI 生成影片、配樂、配音與影音編輯工具</p>
+  <h3>🔥 長青熱門</h3>
+  <div class="grid"><a class="card" href="https://github.com/Anil-matcha/Open-Generative-AI" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">Anil-matcha/Open-Generative-AI</span>
+    <span class="stars">⭐ 34.8k</span>
+  </div>
+  <span class="delta up">▲ 17</span>
+  <p class="desc">Uncensored Open-source alternative to AI video platforms — Free AI image &amp; video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.</p>
+  <div class="chips"><span class="chip lang">JavaScript</span><span class="chip">ai-art-generator</span><span class="chip">ai-image-generation</span><span class="chip">ai-video-generation</span><span class="chip">fal-ai-alternative</span></div>
+</a><a class="card" href="https://github.com/invoke-ai/InvokeAI" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">invoke-ai/InvokeAI</span>
+    <span class="stars">⭐ 29.1k</span>
+  </div>
+  <span class="delta up">▲ 1</span>
+  <p class="desc">Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serve</p>
+  <div class="chips"><span class="chip lang">TypeScript</span><span class="chip">ai-art</span><span class="chip">artificial-intelligence</span><span class="chip">generative-art</span><span class="chip">image-generation</span></div>
+</a><a class="card" href="https://github.com/HBAI-Ltd/Toonflow-app" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">HBAI-Ltd/Toonflow-app</span>
+    <span class="stars">⭐ 21.9k</span>
+  </div>
+  <span class="delta up">▲ 9</span>
+  <p class="desc">短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infinite canvas, AI agents, storyboarding, image and video generation. Self-hosted and extensible</p>
+  <div class="chips"><span class="chip lang">TypeScript</span><span class="chip">ai-agents</span><span class="chip">ai-comic</span><span class="chip">ai-content-creation</span><span class="chip">ai-filmmaking</span></div>
+</a><a class="card" href="https://github.com/duixcom/Duix-Avatar" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">duixcom/Duix-Avatar</span>
+    <span class="stars">⭐ 16.3k</span>
+  </div>
+  <span class="delta up">▲ 1</span>
+  <p class="desc">🚀 Truly open-source AI avatar(digital human) toolkit for offline video generation and digital human cloning.</p>
+  <div class="chips"><span class="chip lang">C</span><span class="chip">ai-avatar</span><span class="chip">ai-avatars</span><span class="chip">cloning</span><span class="chip">cloning-tool</span></div>
+</a><a class="card" href="https://github.com/multimodal-art-projection/YuE" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">multimodal-art-projection/YuE</span>
+    <span class="stars">⭐ 13.5k</span>
+  </div>
+  <span class="delta up">▲ 4</span>
+  <p class="desc">YuE2: frontier music generation with symbolic planning, zero-shot covers, and agentic music editing.</p>
+  <div class="chips"><span class="chip lang">Python</span><span class="chip">ai</span><span class="chip">audio-generation</span><span class="chip">deep-learning</span><span class="chip">foundation-models</span></div>
+</a><a class="card" href="https://github.com/brycedrennan/imaginAIry" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">brycedrennan/imaginAIry</span>
+    <span class="stars">⭐ 8,179</span>
+  </div>
+  
+  <p class="desc">Pythonic AI generation of images and videos</p>
+  <div class="chips"><span class="chip lang">Python</span></div>
+</a><a class="card" href="https://github.com/open-mmlab/mmagic" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">open-mmlab/mmagic</span>
+    <span class="stars">⭐ 7,484</span>
+  </div>
+  
+  <p class="desc">OpenMMLab Multimodal Advanced, Generative, and Intelligent Creation Toolbox. Unlock the magic 🪄: Generative-AI (AIGC), easy-to-use APIs, awsome model zoo, diffusion models, for text-to-image generation, image/video restoration/enhancement, etc.</p>
+  <div class="chips"><span class="chip lang">Jupyter Notebook</span><span class="chip">aigc</span><span class="chip">computer-vision</span><span class="chip">deep-learning</span><span class="chip">diffusion</span></div>
+</a><a class="card" href="https://github.com/fspecii/ace-step-ui" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">fspecii/ace-step-ui</span>
+    <span class="stars">⭐ 5,223</span>
+  </div>
+  
+  <p class="desc">🎵 The Ultimate Open Source Suno Alternative - Professional UI for ACE-Step 1.5 AI Music Generation. Free, local, unlimited. Stop paying for Suno!</p>
+  <div class="chips"><span class="chip lang">JavaScript</span><span class="chip">ace-step</span><span class="chip">ai</span><span class="chip">ai-music</span><span class="chip">local-first</span></div>
+</a><a class="card" href="https://github.com/0xShug0/audio.cpp" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">0xShug0/audio.cpp</span>
+    <span class="stars">⭐ 4,247</span>
+  </div>
+  <span class="delta up">▲ 1</span>
+  <p class="desc">An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.</p>
+  <div class="chips"><span class="chip lang">C++</span><span class="chip">ai</span><span class="chip">amd-gpu</span><span class="chip">apple-silicon</span><span class="chip">asr</span></div>
+</a><a class="card" href="https://github.com/riffusion/riffusion-hobby" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">riffusion/riffusion-hobby</span>
+    <span class="stars">⭐ 3,908</span>
+  </div>
+  
+  <p class="desc">Stable diffusion for real-time music generation</p>
+  <div class="chips"><span class="chip lang">Python</span><span class="chip">ai</span><span class="chip">audio</span><span class="chip">diffusers</span><span class="chip">diffusion</span></div>
+</a></div>
+  <h3>🆕 近 30 天新星</h3>
+  <div class="grid"><a class="card" href="https://github.com/andyhuo520/digital-human-koubo" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">andyhuo520/digital-human-koubo</span>
+    <span class="stars">⭐ 1,991</span>
+  </div>
+  <span class="delta up">▲ 3</span>
+  <p class="desc">AI digital-human talking-head videos from one photo: Renoise MCP generation + 5 editing styles + 48 creator-grade packaging components. Agent skill for Claude Code / Codex / OpenClaw / WorkBuddy …</p>
+  <div class="chips"><span class="chip lang">TypeScript</span></div>
+</a><a class="card" href="https://github.com/qianshuixia/shrimpreel" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">qianshuixia/shrimpreel</span>
+    <span class="stars">⭐ 441</span>
+  </div>
+  <span class="delta up">▲ 1</span>
+  <p class="desc">Open-source template for &quot;one photo → AI video that follows a viral template&quot; SaaS sites, one site per trending keyword. Cloudflare Workers + D1/R2/KV/Queues, TanStack Start + Hono, Google sign-in, credit packs (Waffo/Dodo), fal.ai video generation, admin console.</p>
+  <div class="chips"><span class="chip lang">TypeScript</span><span class="chip">ai-video</span><span class="chip">cloudflare-d1</span><span class="chip">cloudflare-r2</span><span class="chip">cloudflare-workers</span></div>
+</a><a class="card" href="https://github.com/DruidavShadow23464/local-ai-resocket-telegram" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">DruidavShadow23464/local-ai-resocket-telegram</span>
+    <span class="stars">⭐ 94</span>
+  </div>
+  
+  <p class="desc">An Autonomous Dual-Model Private AI Assistant with Telegram Voice/Chat interface, ComfyUI 720p HD Video Generation, Dynamic Scheduling, Real-Time Web Browsing &amp; Self-Evolving Markdown Skill Memory.</p>
+  <div class="chips"><span class="chip lang">HTML</span><span class="chip">comfyui-workflow</span><span class="chip">content-automation-ai</span><span class="chip">expense-tracker</span><span class="chip">langgraph</span></div>
+</a><a class="card" href="https://github.com/chenisan/13soul-storyboard-studio" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">chenisan/13soul-storyboard-studio</span>
+    <span class="stars">⭐ 34</span>
+  </div>
+  
+  <p class="desc">Local browser-based storyboard tool for AI video: X/Y/Z camera coordinates, camera gear, 3D director stage, first-frame generation via Codex CLI (UI in Traditional Chinese)</p>
+  <div class="chips"><span class="chip lang">JavaScript</span></div>
+</a><a class="card" href="https://github.com/Xmax-AI/XmaxSDK-MacOS" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">Xmax-AI/XmaxSDK-MacOS</span>
+    <span class="stars">⭐ 21</span>
+  </div>
+  
+  <p class="desc">macOS SDK for real-time interactive video generation with Xmax AI</p>
+  <div class="chips"><span class="chip lang">Swift</span><span class="chip">ai</span><span class="chip">macos</span><span class="chip">realtime</span><span class="chip">sdk</span></div>
+</a></div>
+</section>
+<section id="ai-agent" class="cat">
+  <h2><span class="cat-icon">🤖</span>AI Agent 類</h2>
+  <p class="cat-desc">Agent 框架、MCP 伺服器、自動化工作流程</p>
+  <h3>🔥 長青熱門</h3>
+  <div class="grid"><a class="card" href="https://github.com/obra/superpowers" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">obra/superpowers</span>
+    <span class="stars">⭐ 317.9k</span>
+  </div>
+  <span class="delta up">▲ 35</span>
+  <p class="desc">An agentic skills framework &amp; software development methodology that works.</p>
+  <div class="chips"><span class="chip lang">Shell</span><span class="chip">ai</span><span class="chip">brainstorming</span><span class="chip">coding</span><span class="chip">obra</span></div>
+</a><a class="card" href="https://github.com/langchain-ai/langchain" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">langchain-ai/langchain</span>
+    <span class="stars">⭐ 149.6k</span>
+  </div>
+  <span class="delta up">▲ 5</span>
+  <p class="desc">The agent engineering platform.</p>
+  <div class="chips"><span class="chip lang">Python</span><span class="chip">agents</span><span class="chip">ai</span><span class="chip">ai-agents</span><span class="chip">anthropic</span></div>
+</a><a class="card" href="https://github.com/punkpeye/awesome-mcp-servers" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">punkpeye/awesome-mcp-servers</span>
+    <span class="stars">⭐ 97.7k</span>
+  </div>
+  <span class="delta up">▲ 3</span>
+  <p class="desc">A collection of MCP servers.</p>
+  <div class="chips"><span class="chip">ai</span><span class="chip">mcp</span></div>
+</a><a class="card" href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">heygen-com/hyperframes</span>
+    <span class="stars">⭐ 84.6k</span>
+  </div>
+  <span class="delta up">▲ 41</span>
+  <p class="desc">Write HTML. Render video. Built for agents.</p>
+  <div class="chips"><span class="chip lang">TypeScript</span><span class="chip">ai</span><span class="chip">ai-agents</span><span class="chip">animation</span><span class="chip">claude-code</span></div>
+</a><a class="card" href="https://github.com/headroomlabs-ai/headroom" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">headroomlabs-ai/headroom</span>
+    <span class="stars">⭐ 79.7k</span>
+  </div>
+  <span class="delta up">▲ 8</span>
+  <p class="desc">Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.</p>
+  <div class="chips"><span class="chip lang">Python</span><span class="chip">agent</span><span class="chip">ai</span><span class="chip">anthropic</span><span class="chip">claude-code</span></div>
+</a><a class="card" href="https://github.com/FoundationAgents/MetaGPT" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">FoundationAgents/MetaGPT</span>
+    <span class="stars">⭐ 71.3k</span>
+  </div>
+  <span class="delta up">▲ 1</span>
+  <p class="desc">🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming</p>
+  <div class="chips"><span class="chip lang">Python</span><span class="chip">agent</span><span class="chip">gpt</span><span class="chip">llm</span><span class="chip">metagpt</span></div>
+</a><a class="card" href="https://github.com/microsoft/autogen" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">microsoft/autogen</span>
+    <span class="stars">⭐ 61.8k</span>
+  </div>
+  <span class="delta up">▲ 5</span>
+  <p class="desc">A programming framework for agentic AI</p>
+  <div class="chips"><span class="chip lang">Python</span><span class="chip">agentic</span><span class="chip">agentic-agi</span><span class="chip">agents</span><span class="chip">ai</span></div>
+</a><a class="card" href="https://github.com/crewAIInc/crewAI" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">crewAIInc/crewAI</span>
+    <span class="stars">⭐ 60.9k</span>
+  </div>
+  <span class="delta up">▲ 8</span>
+  <p class="desc">Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.</p>
+  <div class="chips"><span class="chip lang">Python</span><span class="chip">agents</span><span class="chip">ai</span><span class="chip">ai-agents</span><span class="chip">aiagentframework</span></div>
+</a><a class="card" href="https://github.com/zylon-ai/private-gpt" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">zylon-ai/private-gpt</span>
+    <span class="stars">⭐ 57.6k</span>
+  </div>
+  
+  <p class="desc">Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.</p>
+  <div class="chips"><span class="chip lang">Python</span><span class="chip">ai</span><span class="chip">ai-tools</span><span class="chip">on-premise</span></div>
+</a><a class="card" href="https://github.com/DayuanJiang/next-ai-draw-io" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">DayuanJiang/next-ai-draw-io</span>
+    <span class="stars">⭐ 37k</span>
+  </div>
+  <span class="delta up">▲ 1</span>
+  <p class="desc">Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.</p>
+  <div class="chips"><span class="chip lang">TypeScript</span><span class="chip">ai</span><span class="chip">architecture-diagram</span><span class="chip">claude-code</span><span class="chip">deepseek-harness</span></div>
+</a></div>
+  <h3>🆕 近 30 天新星</h3>
+  <div class="grid"><a class="card" href="https://github.com/qybaihe/bla" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">qybaihe/bla</span>
+    <span class="stars">⭐ 5,764</span>
+  </div>
+  <span class="delta up">▲ 13</span>
+  <p class="desc">🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server &amp; CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors &amp; Android DEX against AI reverse-engineering agents (REA).</p>
+  <div class="chips"><span class="chip lang">TypeScript</span><span class="chip">adversarial-ai</span><span class="chip">ai-security</span><span class="chip">android-security</span><span class="chip">binary-protection</span></div>
+</a><a class="card" href="https://github.com/JosssphZhou/poki" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">JosssphZhou/poki</span>
+    <span class="stars">⭐ 1,332</span>
+  </div>
+  <span class="delta up">▲ 6</span>
+  <p class="desc">Let AI agents operate a real iPhone. Local MCP server and agent, no jailbreak, no extra hardware.</p>
+  <div class="chips"><span class="chip lang">Swift</span><span class="chip">ai-agents</span><span class="chip">automation</span><span class="chip">ios</span><span class="chip">iphone</span></div>
+</a><a class="card" href="https://github.com/anomalyco/browse" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">anomalyco/browse</span>
+    <span class="stars">⭐ 601</span>
+  </div>
+  <span class="delta up">▲ 2</span>
+  <p class="desc">Let your AI agents use your real browser: an MCP server and a Chromium extension</p>
+  <div class="chips"><span class="chip lang">TypeScript</span></div>
+</a><a class="card" href="https://github.com/ngocanhnckh/renderlint" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">ngocanhnckh/renderlint</span>
+    <span class="stars">⭐ 527</span>
+  </div>
+  <span class="delta up">▲ 3</span>
+  <p class="desc">Lint the rendered UI: catches overflowing text, low contrast, overlaps, broken responsive layouts, emoji icons and more in any web framework. Built for AI coding agents.</p>
+  <div class="chips"><span class="chip lang">JavaScript</span><span class="chip">accessibility</span><span class="chip">ai-agents</span><span class="chip">claude-code</span><span class="chip">contrast</span></div>
+</a><a class="card" href="https://github.com/chutingyean/Agent-Cockpit" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">chutingyean/Agent-Cockpit</span>
+    <span class="stars">⭐ 501</span>
+  </div>
+  <span class="delta down">▼ 1</span>
+  <p class="desc">Evidence-chain whiteboard + MCP server for AI research agents: every claim traces back to the run and code that produced it. 讓 AI agent 做研究時，每個結論都能追到產生它的程式碼。Claude Code · Codex · Cursor · Gemini CLI</p>
+  <div class="chips"><span class="chip lang">JavaScript</span><span class="chip">ai-agents</span><span class="chip">claude-code</span><span class="chip">code-review</span><span class="chip">codex</span></div>
+</a><a class="card" href="https://github.com/racdeufindurch198812/Blender-AI-MCP-Studio" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">racdeufindurch198812/Blender-AI-MCP-Studio</span>
+    <span class="stars">⭐ 456</span>
+  </div>
+  <span class="delta up">▲ 3</span>
+  <p class="desc">Blender AI MCP Studio is an AI assistant and built-in Model Context Protocol MCP server for Blender that turns plain-language briefs into inspected, approved and reversible 3D scene operations — with a visual chat workspace, multi-agent teams and your choice of AI models. · blender ai mcp studio · mcp-for-blender · mcp for blender pro</p>
+  <div class="chips"><span class="chip">3d-automation</span><span class="chip">3d-modeling</span><span class="chip">blender</span><span class="chip">blender-addon</span></div>
+</a><a class="card" href="https://github.com/zovulrira1974/blender-ai-copilot-assets" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">zovulrira1974/blender-ai-copilot-assets</span>
+    <span class="stars">⭐ 455</span>
+  </div>
+  <span class="delta up">▲ 1</span>
+  <p class="desc">An asset-savvy AI copilot for Blender—search Poly Haven, Sketchfab and Poly Pizza mid-conversation, check what fits, import after your confirmation, with 27 scene tools and a built-in MCP server alongside. · blender-ai-copilot-assets · blender · blender 3d · blender addon · blender plugin · blender extension · blender scripting · blender automation</p>
+  <div class="chips"><span class="chip">3d-automation</span><span class="chip">3d-modeling</span><span class="chip">blender</span><span class="chip">blender-addon</span></div>
+</a><a class="card" href="https://github.com/AbuZar-Ansarii/Jarvis" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">AbuZar-Ansarii/Jarvis</span>
+    <span class="stars">⭐ 129</span>
+  </div>
+  <span class="delta up">▲ 2</span>
+  <p class="desc">An autonomous, local-first on-device AI agent and Android OS automation framework featuring full accessibility control,   │ continuous voice intelligence, and self-evolving workflow execution.</p>
+  <div class="chips"><span class="chip lang">Dart</span><span class="chip">ai-agents</span><span class="chip">android</span><span class="chip">automation-agent</span><span class="chip">edge-tts</span></div>
+</a></div>
+</section>
+<section id="story" class="cat">
+  <h2><span class="cat-icon">✍️</span>寫小說和故事</h2>
+  <p class="cat-desc">AI 小說創作、故事生成、文字冒險與劇本工具</p>
+  <h3>🔥 長青熱門</h3>
+  <div class="grid"><a class="card" href="https://github.com/zenstory-ai/oh-story-claudecode" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">zenstory-ai/oh-story-claudecode</span>
+    <span class="stars">⭐ 8,628</span>
+  </div>
+  <span class="delta up">▲ 3</span>
+  <p class="desc">AI 写网文全流程 skill 包：扫榜选材、拆解爆款、大纲细纲、长篇设定与伏笔追踪、短篇反转、去AI味与封面生成，适配 Claude Code / Codex / Antigravity / OpenCode 等 ｜ Agent skill pack for writing Chinese web novels</p>
+  <div class="chips"><span class="chip lang">Python</span><span class="chip">agent-skills</span><span class="chip">ai-agent</span><span class="chip">ai-novel-writing</span><span class="chip">ai-writing</span></div>
+</a><a class="card" href="https://github.com/PenglongHuang/chinese-novelist-skill" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">PenglongHuang/chinese-novelist-skill</span>
+    <span class="stars">⭐ 4,937</span>
+  </div>
+  <span class="delta up">▲ 1</span>
+  <p class="desc">🎭 AI 写小说：从零生成 10-50 章完整中文小说，三层问答 · 创作记忆 · 悬念钩子 · 自动校验，长篇网文连载皆宜｜开源免费，适配主流 coding agent｜🤝 Infistar.cc 赞助 · 注册送 $5｜AI novel writing skill</p>
+  <div class="chips"><span class="chip lang">JavaScript</span><span class="chip">agent</span><span class="chip">ai-fiction</span><span class="chip">ai-novel</span><span class="chip">ai-writing</span></div>
+</a><a class="card" href="https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">ExplosiveCoderflome/AI-Novel-Writing-Assistant</span>
+    <span class="stars">⭐ 3,476</span>
+  </div>
+  <span class="delta up">▲ 1</span>
+  <p class="desc">面向长篇小说创作的 AI Native 开源系统，用 Agent、世界观、写法引擎、RAG 和整本生产工作流，帮助新手从一句灵感走到完整小说。AI-native engine for end-to-end novel creation — from idea to full chapters, with structured planning, worldbuilding, and agent-driven workflows.</p>
+  <div class="chips"><span class="chip lang">TypeScript</span><span class="chip">agent-workflow</span><span class="chip">ai</span><span class="chip">creative-writing</span><span class="chip">long-form-fiction</span></div>
+</a><a class="card" href="https://github.com/liangdabiao/Seedance2-Storyboard-Generator" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">liangdabiao/Seedance2-Storyboard-Generator</span>
+    <span class="stars">⭐ 2,871</span>
+  </div>
+  <span class="delta up">▲ 2</span>
+  <p class="desc">一句话：试错成本越来越高，提示词的重要性从来没有像今天这样大。Seedance 2.0 Storyboard Generator 开源剧情剧本Skill工具，帮佬友一键写好剧本 - 将小说/故事转化为多集视频。 为什么做这个？ 因为 seedance2 已经改变了一切，需要新的剧本剧情制作工具，更好的利用新AI的能力和更方便的制作短剧</p>
+  <div class="chips"><span class="chip">agent</span><span class="chip">skill</span><span class="chip">skills</span></div>
+</a><a class="card" href="https://github.com/EthanYoQ/Pagekin" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">EthanYoQ/Pagekin</span>
+    <span class="stars">⭐ 2,647</span>
+  </div>
+  <span class="delta up">▲ 1</span>
+  <p class="desc">Pagekin，免费 AI 小说写作软件，从设定、蓝图到正文、审稿、定稿；支持拆解仿写、续写、改写，可导入写作 Skill（如去 AI 味）。模型需自行配置，作品在本地。Pagekin (formerly AI Novel Writer): free, open-source AI novel writing app for long novels and web fiction. Imitate, continue, rewrite; import writing skills. Local-first, no model bundled. Windo</p>
+  <div class="chips"><span class="chip lang">TypeScript</span><span class="chip">ai-novel</span><span class="chip">ai-writing</span><span class="chip">ai-writing-assistant</span><span class="chip">chinese</span></div>
+</a><a class="card" href="https://github.com/syrizelink/OpenFic" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">syrizelink/OpenFic</span>
+    <span class="stars">⭐ 1,307</span>
+  </div>
+  <span class="delta up">▲ 1</span>
+  <p class="desc">专为小说创作打造的跨平台、用户友好、AI Native 的一站式 Vibe Writing 工具。A cross-platform, user-friendly, AI-native, all-in-one Vibe Writing tool designed specifically for novel writing.</p>
+  <div class="chips"><span class="chip lang">Python</span><span class="chip">agent</span><span class="chip">ai</span><span class="chip">ai-tools</span><span class="chip">cross-platform</span></div>
+</a><a class="card" href="https://github.com/mind-protocol/terminal-velocity" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">mind-protocol/terminal-velocity</span>
+    <span class="stars">⭐ 1,111</span>
+  </div>
+  
+  <p class="desc">A novel created autonomously by a team of 10 AI agents</p>
+  <div class="chips"><span class="chip lang">Python</span><span class="chip">book</span><span class="chip">writing</span></div>
+</a><a class="card" href="https://github.com/yangqi1309134997-coder/ai-novel-generator" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">yangqi1309134997-coder/ai-novel-generator</span>
+    <span class="stars">⭐ 245</span>
+  </div>
+  
+  <p class="desc">An AI-powered tool to automatically generate long-form novels and stories. ai小说生成工具（一个利用 AI 自动生成长篇小说和故事的工具。）</p>
+  <div class="chips"><span class="chip lang">Python</span></div>
+</a><a class="card" href="https://github.com/southleft/story-ui" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">southleft/story-ui</span>
+    <span class="stars">⭐ 241</span>
+  </div>
+  
+  <p class="desc">AI-powered Storybook story generator — works with any framework, any design system, any LLM provider</p>
+  <div class="chips"><span class="chip lang">TypeScript</span><span class="chip">ai</span><span class="chip">angular</span><span class="chip">code-generation</span><span class="chip">component-library</span></div>
+</a></div>
+  <h3>🆕 近 30 天新星</h3>
+  <div class="grid"><a class="card" href="https://github.com/impacifist/ComfyUI-Storyboard-Generator" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">impacifist/ComfyUI-Storyboard-Generator</span>
+    <span class="stars">⭐ 10</span>
+  </div>
+  
+  <p class="desc">Create storyboards in ComfyUI, convert them into AI video prompts, and connect each clip as a STRING node.</p>
+  <div class="chips"><span class="chip lang">Python</span></div>
+</a></div>
+</section>
+<section id="literature" class="cat">
+  <h2><span class="cat-icon">📚</span>AI 文獻探討</h2>
+  <p class="cat-desc">文獻回顧、論文閱讀助理、學術寫作與引用工具</p>
+  <h3>🔥 長青熱門</h3>
+  <div class="grid"><a class="card" href="https://github.com/khoj-ai/khoj" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">khoj-ai/khoj</span>
+    <span class="stars">⭐ 38.1k</span>
+  </div>
+  
+  <p class="desc">Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI (gpt, claude, gemini, llama, qwen, mistral). Get started - free.</p>
+  <div class="chips"><span class="chip lang">Python</span><span class="chip">agent</span><span class="chip">ai</span><span class="chip">assistant</span><span class="chip">chat</span></div>
+</a><a class="card" href="https://github.com/dzhng/deep-research" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">dzhng/deep-research</span>
+    <span class="stars">⭐ 19.9k</span>
+  </div>
+  
+  <p class="desc">An AI-powered research assistant that performs iterative, deep research on any topic by combining search engines, web scraping, and large language models.  The goal of this repo is to provide the simplest implementation of a deep research agent - e.g. an agent that can refine its</p>
+  <div class="chips"><span class="chip lang">TypeScript</span><span class="chip">agent</span><span class="chip">ai</span><span class="chip">gpt</span><span class="chip">o3-mini</span></div>
+</a><a class="card" href="https://github.com/arc53/DocsGPT" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">arc53/DocsGPT</span>
+    <span class="stars">⭐ 18.4k</span>
+  </div>
+  
+  <p class="desc">Private AI platform for agents, assistants and enterprise search. Built-in Agent Builder, Deep research, Document analysis, Multi-model support, and API connectivity for agents.</p>
+  <div class="chips"><span class="chip lang">Python</span><span class="chip">agent-builder</span><span class="chip">agents</span><span class="chip">ai</span><span class="chip">chatgpt</span></div>
+</a><a class="card" href="https://github.com/WUBING2023/PaperSpine" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">WUBING2023/PaperSpine</span>
+    <span class="stars">⭐ 6,308</span>
+  </div>
+  
+  <p class="desc">Open-source AI for Science Skill for research agents. Review literature, run analyses, make scientific figures, and deliver editable papers from chat.</p>
+  <div class="chips"><span class="chip lang">Python</span></div>
+</a><a class="card" href="https://github.com/54yyyu/zotero-mcp" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">54yyyu/zotero-mcp</span>
+    <span class="stars">⭐ 5,921</span>
+  </div>
+  
+  <p class="desc">Zotero MCP: Connects your Zotero research library with Claude and other AI assistants via the Model Context Protocol to discuss papers, get summaries, analyze citations, and more.</p>
+  <div class="chips"><span class="chip lang">Python</span><span class="chip">ai-agent</span><span class="chip">chatgpt</span><span class="chip">claude</span><span class="chip">claude-code</span></div>
+</a><a class="card" href="https://github.com/Leonxlnx/agentic-ai-prompt-research" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">Leonxlnx/agentic-ai-prompt-research</span>
+    <span class="stars">⭐ 2,571</span>
+  </div>
+  
+  <p class="desc">Research into how agentic AI coding assistants work. Reconstructed prompt patterns, agent coordination, and security classification</p>
+  <div class="chips"><span class="chip">agentic-ai</span><span class="chip">ai-research</span><span class="chip">claude</span><span class="chip">prompt-engineering</span></div>
+</a><a class="card" href="https://github.com/0xSteph/pentest-ai-agents" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">0xSteph/pentest-ai-agents</span>
+    <span class="stars">⭐ 2,446</span>
+  </div>
+  
+  <p class="desc">Turn Claude Code into your offensive security research assistant. Specialized AI subagents for authorized penetration testing plan engagements, analyze recon, research exploits, build detections, audit STIGs, and write reports.</p>
+  <div class="chips"><span class="chip lang">Shell</span><span class="chip">ai-agents</span><span class="chip">ai-security</span><span class="chip">bug-bounty</span><span class="chip">claude-code</span></div>
+</a><a class="card" href="https://github.com/WenyuChiou/ai-research-skills" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">WenyuChiou/ai-research-skills</span>
+    <span class="stars">⭐ 665</span>
+  </div>
+  
+  <p class="desc">Universal SKILL.md catalog for research workflows: literature review, research design, project memory, manuscript writing, and cross-agent delegation for Claude Code, Codex, Gemini, Cursor, OpenClaw, and generic AI clients.</p>
+  <div class="chips"><span class="chip lang">Python</span><span class="chip">academic-writing</span><span class="chip">agentic-ai</span><span class="chip">agentskills</span><span class="chip">ai-research</span></div>
+</a><a class="card" href="https://github.com/harshaneel/humanize" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">harshaneel/humanize</span>
+    <span class="stars">⭐ 625</span>
+  </div>
+  
+  <p class="desc">Best static AI text humanizer. Two research-grounded LLM-agnostic skills that make AI writing sound human and relatable. Nine levers, 50+ peer-reviewed sources, 2024-2026 detection literature.</p>
+  <div class="chips"><span class="chip lang">HTML</span><span class="chip">ai-content-detection</span><span class="chip">ai-detection</span><span class="chip">ai-humanizer</span><span class="chip">ai-writing-detection</span></div>
+</a><a class="card" href="https://github.com/khoj-ai/openpaper" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">khoj-ai/openpaper</span>
+    <span class="stars">⭐ 524</span>
+  </div>
+  
+  <p class="desc">Open Paper is a workbench for managing your research library. Read, annotate, and understand your papers all in one place. Use an AI assistant to conduct your literature review.</p>
+  <div class="chips"><span class="chip lang">Python</span><span class="chip">ai</span><span class="chip">ai-assistant</span><span class="chip">ai-pdf-reader</span><span class="chip">copilot</span></div>
+</a></div>
+  <h3>🆕 近 30 天新星</h3>
+  <div class="grid"><a class="card" href="https://github.com/bis-med-it/marco-BIS" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">bis-med-it/marco-BIS</span>
+    <span class="stars">⭐ 73</span>
+  </div>
+  
+  <p class="desc">MaRCo@BIS — the MAcroeconometric Research Companion: An agentic-AI skill framework that provides a research assistant for macroeconometric analysis.</p>
+  <div class="chips"><span class="chip lang">Python</span></div>
+</a><a class="card" href="https://github.com/pjmbatman/batang" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">pjmbatman/batang</span>
+    <span class="stars">⭐ 18</span>
+  </div>
+  
+  <p class="desc">One hub for battery research: 3,400 standardized cells, DFN/SPMe/Neural P2D simulation and no-code AI modeling on one schema, used interactively with Batangi, a research assistant, or by hand.</p>
+  <div class="chips"><span class="chip lang">Python</span><span class="chip">battery</span><span class="chip">battery-data</span><span class="chip">battery-degradation</span><span class="chip">battery-simulation</span></div>
+</a></div>
+</section>
+<section id="skills" class="cat">
+  <h2><span class="cat-icon">🛠️</span>實用 AI 最新技能</h2>
+  <p class="cat-desc">Awesome 清單、實用技能包、開發者生產力工具</p>
+  <h3>🔥 長青熱門</h3>
+  <div class="grid"><a class="card" href="https://github.com/obra/superpowers" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">obra/superpowers</span>
+    <span class="stars">⭐ 317.9k</span>
+  </div>
+  <span class="delta up">▲ 35</span>
+  <p class="desc">An agentic skills framework &amp; software development methodology that works.</p>
+  <div class="chips"><span class="chip lang">Shell</span><span class="chip">ai</span><span class="chip">brainstorming</span><span class="chip">coding</span><span class="chip">obra</span></div>
+</a><a class="card" href="https://github.com/Shubhamsaboo/awesome-llm-apps" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">Shubhamsaboo/awesome-llm-apps</span>
+    <span class="stars">⭐ 144.7k</span>
+  </div>
+  <span class="delta up">▲ 12</span>
+  <p class="desc">100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.</p>
+  <div class="chips"><span class="chip lang">Python</span><span class="chip">agents</span><span class="chip">llms</span><span class="chip">python</span><span class="chip">rag</span></div>
+</a><a class="card" href="https://github.com/JuliusBrussee/caveman" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">JuliusBrussee/caveman</span>
+    <span class="stars">⭐ 120.4k</span>
+  </div>
+  <span class="delta up">▲ 22</span>
+  <p class="desc">🪨 why use many token when few token do trick. Viral skill + proxy for coding agents that cuts 65% of tokens by talking like a caveman.</p>
+  <div class="chips"><span class="chip lang">Go</span><span class="chip">ai</span><span class="chip">anthropic</span><span class="chip">caveman</span><span class="chip">claude</span></div>
+</a><a class="card" href="https://github.com/addyosmani/agent-skills" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">addyosmani/agent-skills</span>
+    <span class="stars">⭐ 117.8k</span>
+  </div>
+  <span class="delta up">▲ 32</span>
+  <p class="desc">Production-grade engineering skills for AI coding agents.</p>
+  <div class="chips"><span class="chip lang">JavaScript</span><span class="chip">agent-skills</span><span class="chip">antigravity</span><span class="chip">claude-code</span><span class="chip">codex</span></div>
+</a><a class="card" href="https://github.com/Leonxlnx/taste-skill" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">Leonxlnx/taste-skill</span>
+    <span class="stars">⭐ 115.9k</span>
+  </div>
+  <span class="delta up">▲ 39</span>
+  <p class="desc">Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages</p>
+  <div class="chips"><span class="chip lang">JavaScript</span><span class="chip">agent-skills</span><span class="chip">ai-agents</span><span class="chip">anti-slop</span><span class="chip">claude-code</span></div>
+</a><a class="card" href="https://github.com/bytedance/deer-flow" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">bytedance/deer-flow</span>
+    <span class="stars">⭐ 85.4k</span>
+  </div>
+  <span class="delta up">▲ 3</span>
+  <p class="desc">An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.</p>
+  <div class="chips"><span class="chip lang">Python</span><span class="chip">agent</span><span class="chip">agentic</span><span class="chip">agentic-framework</span><span class="chip">agentic-workflow</span></div>
+</a><a class="card" href="https://github.com/hesreallyhim/awesome-claude-code" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">hesreallyhim/awesome-claude-code</span>
+    <span class="stars">⭐ 58.1k</span>
+  </div>
+  <span class="delta up">▲ 5</span>
+  <p class="desc">A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins</p>
+  <div class="chips"><span class="chip lang">Python</span><span class="chip">agent-skills</span><span class="chip">agentic-code</span><span class="chip">agentic-coding</span><span class="chip">ai-workflow-optimization</span></div>
+</a><a class="card" href="https://github.com/dipakkr/awesome-ai-engineering" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">dipakkr/awesome-ai-engineering</span>
+    <span class="stars">⭐ 22.6k</span>
+  </div>
+  
+  <p class="desc">🚀 A curated collection of AI engineering resources, roadmaps, tools, and projects covering LLMs, RAG, AI Agents, MCP, fine-tuning, evaluations, and production AI systems.</p>
+  <div class="chips"><span class="chip">agentic-ai</span><span class="chip">ai-agents</span><span class="chip">ai-engineering</span><span class="chip">ai-projects</span></div>
+</a><a class="card" href="https://github.com/kyrolabs/awesome-langchain" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">kyrolabs/awesome-langchain</span>
+    <span class="stars">⭐ 9,597</span>
+  </div>
+  
+  <p class="desc">😎 Awesome list of tools and projects with the awesome LangChain framework</p>
+  <div class="chips"><span class="chip">ai</span><span class="chip">awesome</span><span class="chip">awesome-list</span><span class="chip">langchain</span></div>
+</a><a class="card" href="https://github.com/georgezouq/awesome-ai-in-finance" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">georgezouq/awesome-ai-in-finance</span>
+    <span class="stars">⭐ 6,756</span>
+  </div>
+  
+  <p class="desc">🔬 A curated list of awesome LLMs &amp; deep learning strategies &amp; tools in financial market.</p>
+  <div class="chips"><span class="chip">analysis</span><span class="chip">awesome</span><span class="chip">awesome-list</span><span class="chip">cryptocurrency</span></div>
+</a></div>
+  <h3>🆕 近 30 天新星</h3>
+  <div class="grid"><a class="card" href="https://github.com/benjitaylor/skills" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">benjitaylor/skills</span>
+    <span class="stars">⭐ 3,344</span>
+  </div>
+  <span class="delta up">▲ 5</span>
+  <p class="desc">Skills for AI coding agents.</p>
+  <div class="chips"><span class="chip lang">TypeScript</span></div>
+</a><a class="card" href="https://github.com/DenisSergeevitch/ex-ussr-kinship-research" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">DenisSergeevitch/ex-ussr-kinship-research</span>
+    <span class="stars">⭐ 2,520</span>
+  </div>
+  <span class="delta up">▲ 2</span>
+  <p class="desc">Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.</p>
+  <div class="chips"><span class="chip lang">Python</span><span class="chip">agent-skills</span><span class="chip">archives</span><span class="chip">claude-code</span><span class="chip">codex</span></div>
+</a><a class="card" href="https://github.com/andyhuo520/digital-human-koubo" target="_blank" rel="noopener">
+  <div class="card-head">
+    <span class="repo-name">andyhuo520/digital-human-koubo</span>
+    <span class="stars">⭐ 1,991</span>
+  </div>
+  <span class="delta up">▲ 3</span>
+  <p class="desc">AI digital-human talking-head videos from one photo: Renoise MCP generation + 5 editing styles + 48 creator-grade packaging components. Agent skill for Claude Code / Codex / OpenClaw / WorkBuddy …</p>
   <div class="chips"><span class="chip lang">TypeScript</span></div>
 </a><a class="card" href="https://github.com/konlu/story-studio" target="_blank" rel="noopener">
   <div class="card-head">
