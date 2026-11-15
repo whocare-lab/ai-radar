@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 石頭哥的 AI 雷達 — 每週 GitHub 專案雷達
-流程：GitHub Search API 抓取 → 與上週快照比對星數變化 → 產生靜態網站 index.html → 產生方格子待刊登週報草稿。
+流程：GitHub Search API 抓取 → 與上週快照比對星數變化 → 產生靜態網站 index.html → 產生週報草稿。
 
 只使用 Python 標準庫，無需安裝任何套件。
 在 GitHub Actions 中執行時會自動帶上 GITHUB_TOKEN（每小時 1000 次搜尋配額）；
@@ -166,7 +166,7 @@ def build_site(cfg, data):
   <div class="grid">{new_cards}</div>
 </section>""")
     draft = data.get("draft_file", "")
-    draft_html = f'<a class="draft-link" href="{esc(draft)}" target="_blank" rel="noopener">📄 本週方格子待刊登草稿（點我複製貼上）</a>' if draft else ""
+    draft_html = f'<a class="draft-link" href="{esc(draft)}" target="_blank" rel="noopener">📄 本週週報草稿</a>' if draft else ""
     html = SITE_TEMPLATE
     for k, v in {
         "@@SITE_NAME@@": esc(cfg["site_name"]),
