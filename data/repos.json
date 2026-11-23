@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-16 04:19",
+ "generated_at": "2026-11-23 05:13",
  "categories": [
   {
    "id": "video-music",
@@ -17,10 +17,9 @@
      "full_name": "Anil-matcha/Open-Generative-AI",
      "html_url": "https://github.com/Anil-matcha/Open-Generative-AI",
      "description": "Uncensored Open-source alternative to AI video platforms — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
-     "stars": 34891,
+     "stars": 35782,
      "language": "JavaScript",
      "topics": [
-      "ai-art-generator",
       "ai-image-generation",
       "ai-video-generation",
       "fal-ai-alternative",
@@ -39,17 +38,18 @@
       "text-to-image",
       "text-to-video",
       "uncensored",
+      "uncensored-ai-image-video-generator",
       "wan-video"
      ],
      "created_at": "2023-05-09",
-     "updated_at": "2026-11-16",
-     "delta": 105
+     "updated_at": "2026-11-23",
+     "delta": 891
     },
     {
      "full_name": "invoke-ai/InvokeAI",
      "html_url": "https://github.com/invoke-ai/InvokeAI",
      "description": "Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serve",
-     "stars": 29097,
+     "stars": 29145,
      "language": "TypeScript",
      "topics": [
       "ai-art",
@@ -67,14 +67,14 @@
       "windows"
      ],
      "created_at": "2022-08-17",
-     "updated_at": "2026-11-15",
-     "delta": 0
+     "updated_at": "2026-11-23",
+     "delta": 48
     },
     {
      "full_name": "HBAI-Ltd/Toonflow-app",
      "html_url": "https://github.com/HBAI-Ltd/Toonflow-app",
      "description": "短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infinite canvas, AI agents, storyboarding, image and video generation. Self-hosted and extensible",
-     "stars": 21925,
+     "stars": 22555,
      "language": "TypeScript",
      "topics": [
       "ai-agents",
@@ -99,14 +99,14 @@
       "workflow-automation"
      ],
      "created_at": "2026-01-29",
-     "updated_at": "2026-11-16",
-     "delta": 62
+     "updated_at": "2026-11-23",
+     "delta": 630
     },
     {
      "full_name": "duixcom/Duix-Avatar",
      "html_url": "https://github.com/duixcom/Duix-Avatar",
      "description": "🚀 Truly open-source AI avatar(digital human) toolkit for offline video generation and digital human cloning.",
-     "stars": 16351,
+     "stars": 16423,
      "language": "C",
      "topics": [
       "ai-avatar",
@@ -119,14 +119,14 @@
       "video-synthesis"
      ],
      "created_at": "2024-12-24",
-     "updated_at": "2026-11-16",
-     "delta": 5
+     "updated_at": "2026-11-23",
+     "delta": 72
     },
     {
      "full_name": "multimodal-art-projection/YuE",
      "html_url": "https://github.com/multimodal-art-projection/YuE",
      "description": "YuE2: frontier music generation with symbolic planning, zero-shot covers, and agentic music editing.",
-     "stars": 13521,
+     "stars": 13681,
      "language": "Python",
      "topics": [
       "ai",
@@ -142,25 +142,25 @@
       "voice-cloning"
      ],
      "created_at": "2025-01-23",
-     "updated_at": "2026-11-16",
-     "delta": 12
+     "updated_at": "2026-11-23",
+     "delta": 160
     },
     {
      "full_name": "brycedrennan/imaginAIry",
      "html_url": "https://github.com/brycedrennan/imaginAIry",
      "description": "Pythonic AI generation of images and videos",
-     "stars": 8179,
+     "stars": 8182,
      "language": "Python",
      "topics": [],
      "created_at": "2022-09-12",
-     "updated_at": "2026-11-13",
-     "delta": 0
+     "updated_at": "2026-11-23",
+     "delta": 3
     },
     {
      "full_name": "open-mmlab/mmagic",
      "html_url": "https://github.com/open-mmlab/mmagic",
      "description": "OpenMMLab Multimodal Advanced, Generative, and Intelligent Creation Toolbox. Unlock the magic 🪄: Generative-AI (AIGC), easy-to-use APIs, awsome model zoo, diffusion models, for text-to-image generation, image/video restoration/enhancement, etc.",
-     "stars": 7484,
+     "stars": 7482,
      "language": "Jupyter Notebook",
      "topics": [
       "aigc",
@@ -184,14 +184,14 @@
       "video-super-resolution"
      ],
      "created_at": "2019-08-23",
-     "updated_at": "2026-11-15",
-     "delta": 0
+     "updated_at": "2026-11-21",
+     "delta": -2
     },
     {
      "full_name": "fspecii/ace-step-ui",
      "html_url": "https://github.com/fspecii/ace-step-ui",
      "description": "🎵 The Ultimate Open Source Suno Alternative - Professional UI for ACE-Step 1.5 AI Music Generation. Free, local, unlimited. Stop paying for Suno!",
-     "stars": 5227,
+     "stars": 5250,
      "language": "JavaScript",
      "topics": [
       "ace-step",
@@ -206,14 +206,14 @@
       "typescript"
      ],
      "created_at": "2026-02-04",
-     "updated_at": "2026-11-15",
-     "delta": 4
+     "updated_at": "2026-11-23",
+     "delta": 23
     },
     {
      "full_name": "0xShug0/audio.cpp",
      "html_url": "https://github.com/0xShug0/audio.cpp",
      "description": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.",
-     "stars": 4280,
+     "stars": 4411,
      "language": "C++",
      "topics": [
       "ai",
@@ -238,14 +238,14 @@
       "yue2"
      ],
      "created_at": "2026-06-23",
-     "updated_at": "2026-11-16",
-     "delta": 33
+     "updated_at": "2026-11-23",
+     "delta": 131
     },
     {
      "full_name": "riffusion/riffusion-hobby",
      "html_url": "https://github.com/riffusion/riffusion-hobby",
      "description": "Stable diffusion for real-time music generation",
-     "stars": 3908,
+     "stars": 3907,
      "language": "Python",
      "topics": [
       "ai",
@@ -256,8 +256,8 @@
       "stable-diffusion"
      ],
      "created_at": "2022-11-25",
-     "updated_at": "2026-11-14",
-     "delta": 0
+     "updated_at": "2026-11-19",
+     "delta": -1
     }
    ],
    "new": [
@@ -265,85 +265,139 @@
      "full_name": "andyhuo520/digital-human-koubo",
      "html_url": "https://github.com/andyhuo520/digital-human-koubo",
      "description": "AI digital-human talking-head videos from one photo: Renoise MCP generation + 5 editing styles + 48 creator-grade packaging components. Agent skill for Claude Code / Codex / OpenClaw / WorkBuddy …",
-     "stars": 2000,
+     "stars": 2080,
      "language": "TypeScript",
      "topics": [],
      "created_at": "2026-10-26",
-     "updated_at": "2026-11-16",
-     "delta": 9
+     "updated_at": "2026-11-23",
+     "delta": 80
     },
     {
-     "full_name": "qianshuixia/shrimpreel",
-     "html_url": "https://github.com/qianshuixia/shrimpreel",
-     "description": "Open-source template for \"one photo → AI video that follows a viral template\" SaaS sites, one site per trending keyword. Cloudflare Workers + D1/R2/KV/Queues, TanStack Start + Hono, Google sign-in, credit packs (Waffo/Dodo), fal.ai video generation, admin console.",
-     "stars": 442,
-     "language": "TypeScript",
+     "full_name": "Aroralayla99/capcut-seedance-win",
+     "html_url": "https://github.com/Aroralayla99/capcut-seedance-win",
+     "description": "CapCut Seedance - AI video generation tool for text-to-video synthesis, image animation and motion effects on Windows 10/11",
+     "stars": 399,
+     "language": "",
      "topics": [
-      "ai-video",
-      "cloudflare-d1",
-      "cloudflare-r2",
-      "cloudflare-workers",
-      "fal-ai",
-      "hono",
-      "image-to-video",
-      "react",
-      "saas-boilerplate",
-      "saas-template",
-      "tanstack-start",
-      "typescript"
+      "ai-agent",
+      "ai-automation",
+      "ai-prompts",
+      "audio",
+      "capcut-exe",
+      "codex-skill",
+      "langchain",
+      "mastra",
+      "mem0",
+      "openrouter",
+      "seedance",
+      "seedance-2-0",
+      "seedance-2-5",
+      "seedance-api",
+      "seedance2",
+      "seedance2-api",
+      "text-to-image",
+      "video",
+      "video-generation",
+      "video-production"
      ],
-     "created_at": "2026-10-20",
-     "updated_at": "2026-11-16",
-     "delta": 1
-    },
-    {
-     "full_name": "DruidavShadow23464/local-ai-resocket-telegram",
-     "html_url": "https://github.com/DruidavShadow23464/local-ai-resocket-telegram",
-     "description": "An Autonomous Dual-Model Private AI Assistant with Telegram Voice/Chat interface, ComfyUI 720p HD Video Generation, Dynamic Scheduling, Real-Time Web Browsing & Self-Evolving Markdown Skill Memory.",
-     "stars": 93,
-     "language": "HTML",
-     "topics": [
-      "comfyui-workflow",
-      "content-automation-ai",
-      "expense-tracker",
-      "langgraph",
-      "llama-3",
-      "lm-studio",
-      "lm-studio-api",
-      "telegram-automation-tool",
-      "telegram-bot-interaction-bot"
-     ],
-     "created_at": "2026-11-05",
-     "updated_at": "2026-11-15",
-     "delta": -1
-    },
-    {
-     "full_name": "chenisan/13soul-storyboard-studio",
-     "html_url": "https://github.com/chenisan/13soul-storyboard-studio",
-     "description": "Local browser-based storyboard tool for AI video: X/Y/Z camera coordinates, camera gear, 3D director stage, first-frame generation via Codex CLI (UI in Traditional Chinese)",
-     "stars": 34,
-     "language": "JavaScript",
-     "topics": [],
-     "created_at": "2026-10-25",
-     "updated_at": "2026-11-02",
+     "created_at": "2026-11-21",
+     "updated_at": "2026-11-23",
      "delta": 0
     },
     {
-     "full_name": "Xmax-AI/XmaxSDK-MacOS",
-     "html_url": "https://github.com/Xmax-AI/XmaxSDK-MacOS",
-     "description": "macOS SDK for real-time interactive video generation with Xmax AI",
-     "stars": 21,
-     "language": "Swift",
+     "full_name": "Cloudcode04/runway-ml-pro-win",
+     "html_url": "https://github.com/Cloudcode04/runway-ml-pro-win",
+     "description": "Runway - AI video generation platform for text-to-video synthesis, image animation and motion brush editing on Windows 10/11",
+     "stars": 397,
+     "language": "",
      "topics": [
       "ai",
-      "macos",
-      "realtime",
-      "sdk",
-      "swift",
-      "xmax"
+      "ai-art",
+      "ai-tools",
+      "ai-writing",
+      "artificial-intelligence",
+      "generative-ai",
+      "image-generation",
+      "llm",
+      "pro",
+      "runway",
+      "runway-docs",
+      "runway-ml",
+      "runway-ml-2026",
+      "runway-ml-desktop",
+      "runway-ml-free",
+      "runway-processing",
+      "runway-sdk",
+      "runwayml",
+      "text-to-image",
+      "voice-cloning"
      ],
-     "created_at": "2026-10-18",
-     "updated_at": "2026-11-09",
+     "created_at": "2026-11-21",
+     "updated_at": "2026-11-23",
+     "delta": 0
+    },
+    {
+     "full_name": "josephyoung28/capcut-seedance-win",
+     "html_url": "https://github.com/josephyoung28/capcut-seedance-win",
+     "description": "CapCut Seedance - AI video generation tool for text-to-video synthesis, image animation and motion effects on Windows 10/11",
+     "stars": 389,
+     "language": "",
+     "topics": [
+      "ai-agent",
+      "ai-automation",
+      "ai-prompts",
+      "audio",
+      "capcut-exe",
+      "codex-skill",
+      "langchain",
+      "mastra",
+      "mem0",
+      "openrouter",
+      "seedance",
+      "seedance-2-0",
+      "seedance-2-5",
+      "seedance-api",
+      "seedance2",
+      "seedance2-api",
+      "text-to-image",
+      "video",
+      "video-generation",
+      "video-production"
+     ],
+     "created_at": "2026-11-21",
+     "updated_at": "2026-11-23",
+     "delta": 0
+    },
+    {
+     "full_name": "JieFedorov81/runway-ml-pro-win",
+     "html_url": "https://github.com/JieFedorov81/runway-ml-pro-win",
+     "description": "Runway - AI video generation platform for text-to-video synthesis, image animation and motion brush editing on Windows 10/11",
+     "stars": 388,
+     "language": "",
+     "topics": [
+      "ai",
+      "ai-art",
+      "ai-tools",
+      "ai-writing",
+      "artificial-intelligence",
+      "generative-ai",
+      "image-generation",
+      "llm",
+      "pro",
+      "runway",
+      "runway-ml",
+      "runway-ml-2026",
+      "runway-ml-crack",
+      "runway-ml-desktop",
+      "runway-ml-free",
+      "runway-ml-keygen",
+      "runway-ml-pro-free",
+      "runway-ml-windows",
+      "text-to-image",
+      "voice-cloning"
+     ],
+     "created_at": "2026-11-21",
+     "updated_at": "2026-11-23",
      "delta": 0
     }
    ]
@@ -364,7 +418,7 @@
      "full_name": "obra/superpowers",
      "html_url": "https://github.com/obra/superpowers",
      "description": "An agentic skills framework & software development methodology that works.",
-     "stars": 318132,
+     "stars": 324312,
      "language": "Shell",
      "topics": [
       "ai",
@@ -377,14 +431,14 @@
       "superpowers"
      ],
      "created_at": "2025-10-09",
-     "updated_at": "2026-11-16",
-     "delta": 213
+     "updated_at": "2026-11-23",
+     "delta": 6180
     },
     {
      "full_name": "langchain-ai/langchain",
      "html_url": "https://github.com/langchain-ai/langchain",
      "description": "The agent engineering platform.",
-     "stars": 149597,
+     "stars": 150000,
      "language": "Python",
      "topics": [
       "agents",
@@ -409,55 +463,28 @@
       "typescript"
      ],
      "created_at": "2022-10-17",
-     "updated_at": "2026-11-16",
-     "delta": 43
+     "updated_at": "2026-11-23",
+     "delta": 403
     },
     {
      "full_name": "punkpeye/awesome-mcp-servers",
      "html_url": "https://github.com/punkpeye/awesome-mcp-servers",
      "description": "A collection of MCP servers.",
-     "stars": 97743,
+     "stars": 98400,
      "language": "",
      "topics": [
       "ai",
       "mcp"
      ],
      "created_at": "2024-11-30",
-     "updated_at": "2026-11-16",
-     "delta": 13
-    },
-    {
-     "full_name": "heygen-com/hyperframes",
-     "html_url": "https://github.com/heygen-com/hyperframes",
-     "description": "Write HTML. Render video. Built for agents.",
-     "stars": 84819,
-     "language": "TypeScript",
-     "topics": [
-      "ai",
-      "ai-agents",
-      "animation",
-      "claude-code",
-      "ffmpeg",
-      "framework",
-      "gsap",
-      "html",
-      "html-to-video",
-      "mcp",
-      "motion-graphics",
-      "puppeteer",
-      "rendering",
-      "typescript",
-      "video-editor"
-     ],
-     "created_at": "2026-03-10",
-     "updated_at": "2026-11-16",
-     "delta": 223
+     "updated_at": "2026-11-23",
+     "delta": 657
     },
     {
      "full_name": "headroomlabs-ai/headroom",
      "html_url": "https://github.com/headroomlabs-ai/headroom",
      "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
-     "stars": 79763,
+     "stars": 80555,
      "language": "Python",
      "topics": [
       "agent",
@@ -482,14 +509,14 @@
       "typescript"
      ],
      "created_at": "2026-01-07",
-     "updated_at": "2026-11-16",
-     "delta": 54
+     "updated_at": "2026-11-23",
+     "delta": 792
     },
     {
      "full_name": "FoundationAgents/MetaGPT",
      "html_url": "https://github.com/FoundationAgents/MetaGPT",
      "description": "🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming",
-     "stars": 71285,
+     "stars": 71418,
      "language": "Python",
      "topics": [
       "agent",
@@ -499,14 +526,14 @@
       "multi-agent"
      ],
      "created_at": "2023-06-30",
-     "updated_at": "2026-11-16",
-     "delta": 4
+     "updated_at": "2026-11-23",
+     "delta": 133
     },
     {
      "full_name": "microsoft/autogen",
      "html_url": "https://github.com/microsoft/autogen",
      "description": "A programming framework for agentic AI",
-     "stars": 61865,
+     "stars": 61963,
      "language": "Python",
      "topics": [
       "agentic",
@@ -521,14 +548,14 @@
       "llm-framework"
      ],
      "created_at": "2023-08-18",
-     "updated_at": "2026-11-16",
-     "delta": 16
+     "updated_at": "2026-11-23",
+     "delta": 98
     },
     {
      "full_name": "crewAIInc/crewAI",
      "html_url": "https://github.com/crewAIInc/crewAI",
      "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
-     "stars": 60970,
+     "stars": 61184,
      "language": "Python",
      "topics": [
       "agents",
@@ -538,14 +565,14 @@
       "llms"
      ],
      "created_at": "2023-10-27",
-     "updated_at": "2026-11-16",
-     "delta": 22
+     "updated_at": "2026-11-23",
+     "delta": 214
     },
     {
      "full_name": "zylon-ai/private-gpt",
      "html_url": "https://github.com/zylon-ai/private-gpt",
      "description": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.",
-     "stars": 57639,
+     "stars": 57644,
      "language": "Python",
      "topics": [
       "ai",
@@ -553,14 +580,43 @@
       "on-premise"
      ],
      "created_at": "2023-05-02",
-     "updated_at": "2026-11-16",
-     "delta": 3
+     "updated_at": "2026-11-22",
+     "delta": 5
+    },
+    {
+     "full_name": "AstrBotDevs/AstrBot",
+     "html_url": "https://github.com/AstrBotDevs/AstrBot",
+     "description": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨",
+     "stars": 47363,
+     "language": "Python",
+     "topics": [
+      "agent",
+      "ai",
+      "astrbot",
+      "chatbot",
+      "chatgpt",
+      "discord",
+      "docker",
+      "gemini",
+      "gpt",
+      "llama",
+      "llm",
+      "mcp",
+      "openai",
+      "python",
+      "qq",
+      "qqbot",
+      "telegram"
+     ],
+     "created_at": "2022-12-08",
+     "updated_at": "2026-11-23",
+     "delta": 0
     },
     {
      "full_name": "DayuanJiang/next-ai-draw-io",
      "html_url": "https://github.com/DayuanJiang/next-ai-draw-io",
      "description": "Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.",
-     "stars": 36978,
+     "stars": 37130,
      "language": "TypeScript",
      "topics": [
       "ai",
@@ -581,8 +637,8 @@
       "nextjs"
      ],
      "created_at": "2025-03-23",
-     "updated_at": "2026-11-16",
-     "delta": 16
+     "updated_at": "2026-11-23",
+     "delta": 152
     }
    ],
    "new": [
@@ -590,7 +646,7 @@
      "full_name": "qybaihe/bla",
      "html_url": "https://github.com/qybaihe/bla",
      "description": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
-     "stars": 5821,
+     "stars": 6436,
      "language": "TypeScript",
      "topics": [
       "adversarial-ai",
@@ -614,14 +670,14 @@
       "webassembly"
      ],
      "created_at": "2026-10-25",
-     "updated_at": "2026-11-16",
-     "delta": 57
+     "updated_at": "2026-11-23",
+     "delta": 615
     },
     {
-     "full_name": "hitkeeen/blender-ai-mcp-addon",
-     "html_url": "https://github.com/hitkeeen/blender-ai-mcp-addon",
+     "full_name": "bookwjitchieni1986/blender-ai-mcp-addon",
+     "html_url": "https://github.com/bookwjitchieni1986/blender-ai-mcp-addon",
      "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
-     "stars": 1543,
+     "stars": 2755,
      "language": "",
      "topics": [
       "ai-agents",
@@ -645,98 +701,115 @@
       "ollama",
       "opencode"
      ],
-     "created_at": "2026-11-12",
-     "updated_at": "2026-11-16",
+     "created_at": "2026-11-19",
+     "updated_at": "2026-11-23",
      "delta": 0
     },
     {
-     "full_name": "JosssphZhou/poki",
-     "html_url": "https://github.com/JosssphZhou/poki",
-     "description": "Let AI agents operate a real iPhone. Local MCP server and agent, no jailbreak, no extra hardware.",
-     "stars": 1363,
-     "language": "Swift",
+     "full_name": "XinaTian/MROffice",
+     "html_url": "https://github.com/XinaTian/MROffice",
+     "description": "MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Copilot in every editor edits real Word, Excel and PowerPoint files with you; an MCP server lets Claude, ChatGPT, Cursor an",
+     "stars": 2367,
+     "language": "TypeScript",
      "topics": [
-      "ai-agents",
-      "automation",
-      "ios",
-      "iphone",
+      "ai",
+      "ai-agent",
+      "claude-code",
+      "codex",
+      "copilot",
+      "cursor",
+      "document-editor",
+      "docx",
+      "embed",
+      "excel",
       "mcp",
-      "model-context-protocol"
+      "mcp-server",
+      "microsoft-office-alternative",
+      "office-suite",
+      "pdf-editor",
+      "powerpoint",
+      "pptx",
+      "spreadsheet",
+      "word",
+      "xlsx"
      ],
-     "created_at": "2026-11-05",
-     "updated_at": "2026-11-16",
-     "delta": 31
+     "created_at": "2026-11-10",
+     "updated_at": "2026-11-23",
+     "delta": 0
     },
     {
      "full_name": "anomalyco/browse",
      "html_url": "https://github.com/anomalyco/browse",
      "description": "Let your AI agents use your real browser: an MCP server and a Chromium extension",
-     "stars": 612,
+     "stars": 995,
      "language": "TypeScript",
      "topics": [],
      "created_at": "2026-10-27",
-     "updated_at": "2026-11-16",
-     "delta": 11
+     "updated_at": "2026-11-23",
+     "delta": 383
     },
     {
      "full_name": "ngocanhnckh/renderlint",
      "html_url": "https://github.com/ngocanhnckh/renderlint",
      "description": "Lint the rendered UI: catches overflowing text, low contrast, overlaps, broken responsive layouts, emoji icons and more in any web framework. Built for AI coding agents.",
-     "stars": 552,
+     "stars": 688,
      "language": "JavaScript",
      "topics": [
+      "a11y",
       "accessibility",
       "ai-agents",
+      "ai-coding",
       "claude-code",
       "contrast",
+      "css",
+      "cursor",
+      "developer-tools",
       "frontend",
       "linter",
+      "nextjs",
       "playwright",
+      "react",
       "responsive-design",
       "ui",
-      "visual-testing"
+      "ui-testing",
+      "vibe-coding",
+      "visual-testing",
+      "wcag"
      ],
      "created_at": "2026-10-25",
-     "updated_at": "2026-11-16",
-     "delta": 25
+     "updated_at": "2026-11-23",
+     "delta": 136
     },
     {
-     "full_name": "credoksopho1984/blender-ai-copilot-studio",
-     "html_url": "https://github.com/credoksopho1984/blender-ai-copilot-studio",
-     "description": "An AI copilot and MCP server for Blender that turns plain-language briefs into scene operations—inside a visual chat studio with multi-agent teams, your choice of AI models, and 27 built-in scene tools. · blender-ai-copilot-studio · blender ai · ai for blender · blender copilot ·",
-     "stars": 513,
-     "language": "",
+     "full_name": "chutingyean/Agent-Cockpit",
+     "html_url": "https://github.com/chutingyean/Agent-Cockpit",
+     "description": "Evidence-chain whiteboard + MCP server for AI research agents: every claim traces back to the run and code that produced it. 讓 AI agent 做研究時，每個結論都能追到產生它的程式碼。Claude Code · Codex · Cursor · Gemini CLI",
+     "stars": 522,
+     "language": "JavaScript",
      "topics": [
-      "3d-automation",
-      "3d-modeling",
-      "blender",
-      "blender-addon",
-      "blender-agents",
-      "blender-ai",
-      "blender-assistant",
-      "blender-automation",
-      "blender-chatgpt",
-      "blender-copilot",
-      "blender-extension",
-      "blender-llm",
-      "blender-mcp",
-      "blender-plugin",
-      "blender-scripting",
-      "blender3d",
-      "bpy",
+      "ai-agents",
+      "claude-code",
+      "code-review",
+      "codex",
+      "developer-tools",
+      "knowledge-graph",
       "mcp",
       "mcp-server",
-      "model-context-protocol"
+      "model-context-protocol",
+      "nodejs",
+      "provenance",
+      "reproducibility",
+      "research-tools"
      ],
-     "created_at": "2026-11-12",
-     "updated_at": "2026-11-15",
+     "created_at": "2026-10-26",
+     "updated_at": "2026-11-22",
      "delta": 0
     },
     {
      "full_name": "racdeufindurch198812/Blender-AI-MCP-Studio",
      "html_url": "https://github.com/racdeufindurch198812/Blender-AI-MCP-Studio",
      "description": "Blender AI MCP Studio is an AI assistant and built-in Model Context Protocol MCP server for Blender that turns plain-language briefs into inspected, approved and reversible 3D scene operations — with a visual chat workspace, multi-agent teams and your choice of AI models. · blend",
-     "stars": 511,
+     "stars": 518,
      "language": "",
      "topics": [
       "3d-automation",
@@ -761,32 +834,40 @@
       "model-context-protocol"
      ],
      "created_at": "2026-11-12",
-     "updated_at": "2026-11-15",
-     "delta": 55
+     "updated_at": "2026-11-23",
+     "delta": 7
     },
     {
-     "full_name": "AbuZar-Ansarii/Jarvis",
-     "html_url": "https://github.com/AbuZar-Ansarii/Jarvis",
-     "description": "An autonomous, local-first on-device AI agent and Android OS automation framework featuring full accessibility control,   │ continuous voice intelligence, and self-evolving workflow execution.",
-     "stars": 131,
-     "language": "Dart",
+     "full_name": "ThreatDefence/agentic-attack-detections",
+     "html_url": "https://github.com/ThreatDefence/agentic-attack-detections",
+     "description": "Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero. KQL hunts for Microsoft Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1.",
+     "stars": 436,
+     "language": "Python",
      "topics": [
-      "ai-agents",
-      "android",
-      "automation-agent",
-      "edge-tts",
-      "ironman",
-      "jarvis",
-      "jarvis-ai",
-      "jarvis-ai-assistant",
-      "jarvis-assistant",
-      "local-first",
-      "ollama",
-      "ui-automation"
+      "agentic-ai",
+      "ai-security",
+      "blue-team",
+      "defender-xdr",
+      "detection-engineering",
+      "ioc",
+      "kql",
+      "llm-security",
+      "microsoft-sentinel",
+      "sigma",
+      "sigma-rules",
+      "stix",
+      "suricata",
+      "suricata-rules",
+      "threat-detection",
+      "threat-hunting",
+      "threat-intelligence",
+      "yara",
+      "yara-rules",
+      "zeek"
      ],
-     "created_at": "2026-11-03",
-     "updated_at": "2026-11-16",
-     "delta": 2
+     "created_at": "2026-11-20",
+     "updated_at": "2026-11-23",
+     "delta": 0
     }
    ]
   },
@@ -805,9 +886,9 @@
     {
      "full_name": "zenstory-ai/oh-story-claudecode",
      "html_url": "https://github.com/zenstory-ai/oh-story-claudecode",
-     "description": "AI 写网文全流程 skill 包：扫榜选材、拆解爆款、大纲细纲、长篇设定与伏笔追踪、短篇反转、去AI味与封面生成，适配 Claude Code / Codex / Antigravity / OpenCode 等 ｜ Agent skill pack for writing Chinese web novels",
-     "stars": 8637,
-     "language": "Python",
+     "description": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels",
+     "stars": 8840,
+     "language": "JavaScript",
      "topics": [
       "agent-skills",
       "ai-agent",
@@ -831,14 +912,14 @@
       "zenstory"
      ],
      "created_at": "2026-04-22",
-     "updated_at": "2026-11-16",
-     "delta": 9
+     "updated_at": "2026-11-23",
+     "delta": 203
     },
     {
      "full_name": "PenglongHuang/chinese-novelist-skill",
      "html_url": "https://github.com/PenglongHuang/chinese-novelist-skill",
      "description": "🎭 AI 写小说：从零生成 10-50 章完整中文小说，三层问答 · 创作记忆 · 悬念钩子 · 自动校验，长篇网文连载皆宜｜开源免费，适配主流 coding agent｜🤝 Infistar.cc 赞助 · 注册送 $5｜AI novel writing skill",
-     "stars": 4945,
+     "stars": 5461,
      "language": "JavaScript",
      "topics": [
       "agent",
@@ -858,14 +939,14 @@
       "writing-assistant"
      ],
      "created_at": "2026-01-25",
-     "updated_at": "2026-11-16",
-     "delta": 8
+     "updated_at": "2026-11-23",
+     "delta": 516
     },
     {
      "full_name": "ExplosiveCoderflome/AI-Novel-Writing-Assistant",
      "html_url": "https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant",
      "description": "面向长篇小说创作的 AI Native 开源系统，用 Agent、世界观、写法引擎、RAG 和整本生产工作流，帮助新手从一句灵感走到完整小说。AI-native engine for end-to-end novel creation — from idea to full chapters, with structured planning, worldbuilding, and agent-driven workflows.",
-     "stars": 3477,
+     "stars": 3529,
      "language": "TypeScript",
      "topics": [
       "agent-workflow",
@@ -880,14 +961,14 @@
       "writing-assistant"
      ],
      "created_at": "2025-02-18",
-     "updated_at": "2026-11-16",
-     "delta": 1
+     "updated_at": "2026-11-23",
+     "delta": 52
     },
     {
      "full_name": "liangdabiao/Seedance2-Storyboard-Generator",
      "html_url": "https://github.com/liangdabiao/Seedance2-Storyboard-Generator",
      "description": "一句话：试错成本越来越高，提示词的重要性从来没有像今天这样大。Seedance 2.0 Storyboard Generator 开源剧情剧本Skill工具，帮佬友一键写好剧本 - 将小说/故事转化为多集视频。 为什么做这个？ 因为 seedance2 已经改变了一切，需要新的剧本剧情制作工具，更好的利用新AI的能力和更方便的制作短剧",
-     "stars": 2875,
+     "stars": 2946,
      "language": "",
      "topics": [
       "agent",
@@ -895,14 +976,14 @@
       "skills"
      ],
      "created_at": "2026-02-16",
-     "updated_at": "2026-11-16",
-     "delta": 4
+     "updated_at": "2026-11-23",
+     "delta": 71
     },
     {
      "full_name": "EthanYoQ/Pagekin",
      "html_url": "https://github.com/EthanYoQ/Pagekin",
      "description": "Pagekin，免费 AI 小说写作软件，从设定、蓝图到正文、审稿、定稿；支持拆解仿写、续写、改写，可导入写作 Skill（如去 AI 味）。模型需自行配置，作品在本地。Pagekin (formerly AI Novel Writer): free, open-source AI novel writing app for long novels and web fiction. Imitate, continue, rewrite; import writing skills. Local-first, no model bundled. Windo",
-     "stars": 2659,
+     "stars": 2799,
      "language": "TypeScript",
      "topics": [
       "ai-novel",
@@ -927,14 +1008,14 @@
       "worldbuilding"
      ],
      "created_at": "2026-06-20",
-     "updated_at": "2026-11-16",
-     "delta": 12
+     "updated_at": "2026-11-23",
+     "delta": 140
     },
     {
      "full_name": "syrizelink/OpenFic",
      "html_url": "https://github.com/syrizelink/OpenFic",
      "description": "专为小说创作打造的跨平台、用户友好、AI Native 的一站式 Vibe Writing 工具。A cross-platform, user-friendly, AI-native, all-in-one Vibe Writing tool designed specifically for novel writing.",
-     "stars": 1307,
+     "stars": 1317,
      "language": "Python",
      "topics": [
       "agent",
@@ -950,59 +1031,101 @@
       "writing-tool"
      ],
      "created_at": "2026-06-28",
-     "updated_at": "2026-11-15",
-     "delta": 0
+     "updated_at": "2026-11-22",
+     "delta": 10
     },
     {
      "full_name": "mind-protocol/terminal-velocity",
      "html_url": "https://github.com/mind-protocol/terminal-velocity",
      "description": "A novel created autonomously by a team of 10 AI agents",
-     "stars": 1111,
+     "stars": 1110,
      "language": "Python",
      "topics": [
       "book",
       "writing"
      ],
      "created_at": "2024-11-16",
-     "updated_at": "2026-11-11",
-     "delta": 0
+     "updated_at": "2026-11-19",
+     "delta": -1
     },
     {
-     "full_name": "yangqi1309134997-coder/ai-novel-generator",
-     "html_url": "https://github.com/yangqi1309134997-coder/ai-novel-generator",
-     "description": "An AI-powered tool to automatically generate long-form novels and stories. ai小说生成工具（一个利用 AI 自动生成长篇小说和故事的工具。）",
-     "stars": 245,
+     "full_name": "lcy362/agnes-video-generator",
+     "html_url": "https://github.com/lcy362/agnes-video-generator",
+     "description": "Free AI video generator — open-source & self-hosted. Text/image to 4–12s 720P clips and multi-shot stories with free TTS narration + subtitles. No subscription, no watermark, no GPU. Powered by Agnes AI.",
+     "stars": 750,
      "language": "Python",
-     "topics": [],
-     "created_at": "2026-01-12",
-     "updated_at": "2026-11-07",
+     "topics": [
+      "agnes",
+      "agnes-video",
+      "agnes-video-2-5-flash",
+      "ai-video-generator",
+      "ai-video-maker",
+      "free-ai-software",
+      "free-ai-video",
+      "free-ai-video-generator",
+      "free-short-video",
+      "free-video-generator",
+      "image-to-video",
+      "no-watermark",
+      "open-source-ai-video",
+      "open-source-video",
+      "self-hosted",
+      "shortvideo",
+      "text-to-video",
+      "text-to-video-ai",
+      "text-to-video-api",
+      "video-generator"
+     ],
+     "created_at": "2026-06-12",
+     "updated_at": "2026-11-23",
      "delta": 0
     },
     {
-     "full_name": "southleft/story-ui",
-     "html_url": "https://github.com/southleft/story-ui",
-     "description": "AI-powered Storybook story generator — works with any framework, any design system, any LLM provider",
-     "stars": 241,
-     "language": "TypeScript",
-     "topics": [
-      "ai",
-      "angular",
-      "code-generation",
-      "component-library",
-      "design-system",
-      "mcp",
-      "react",
-      "storybook",
-      "svelte",
-      "vue",
-      "web-components"
-     ],
-     "created_at": "2025-06-16",
-     "updated_at": "2026-11-15",
+     "full_name": "liangdabiao/seedance-storyboard-generator-realman",
+     "html_url": "https://github.com/liangdabiao/seedance-storyboard-generator-realman",
+     "description": "真人实拍质感AI短剧分镜生成器 - Seedance Realman Storyboard Skill 一个帮你把故事/剧本变成真人实拍质感 AI 视频的技能包。  简单说：你给它一个故事，它帮你走完从剧本到成片的全过程，而且生成的画面尽量像真人拍的电影，而不是卡通、动画或塑料感的游戏画面。",
+     "stars": 249,
+     "language": "",
+     "topics": [],
+     "created_at": "2026-11-16",
+     "updated_at": "2026-11-23",
      "delta": 0
     }
    ],
-   "new": []
+   "new": [
+    {
+     "full_name": "Musset-App/musset",
+     "html_url": "https://github.com/Musset-App/musset",
+     "description": "Open-source Mac app for writing novels and books: plain Markdown files, versions, typeset PDF and EPUB. A native Scrivener and Ulysses alternative, with an AI editor that never writes for you.",
+     "stars": 11,
+     "language": "Swift",
+     "topics": [
+      "book-writing",
+      "distraction-free",
+      "epub",
+      "fiction",
+      "macos",
+      "macos-app",
+      "markdown",
+      "markdown-editor",
+      "novel",
+      "novel-writing",
+      "scrivener-alternative",
+      "swift",
+      "swiftui",
+      "text-editor",
+      "typst",
+      "word-processor",
+      "writing",
+      "writing-app",
+      "writing-software",
+      "writing-tool"
+     ],
+     "created_at": "2026-11-10",
+     "updated_at": "2026-11-22",
+     "delta": 0
+    }
+   ]
   },
   {
    "id": "literature",
@@ -1020,7 +1143,7 @@
      "full_name": "khoj-ai/khoj",
      "html_url": "https://github.com/khoj-ai/khoj",
      "description": "Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI (gpt, claude, gemini, llama, qwen, mistral). Get started - free.",
-     "stars": 38143,
+     "stars": 38212,
      "language": "Python",
      "topics": [
       "agent",
@@ -1045,14 +1168,14 @@
       "whatsapp-ai"
      ],
      "created_at": "2021-08-16",
-     "updated_at": "2026-11-16",
-     "delta": 10
+     "updated_at": "2026-11-23",
+     "delta": 69
     },
     {
      "full_name": "dzhng/deep-research",
      "html_url": "https://github.com/dzhng/deep-research",
      "description": "An AI-powered research assistant that performs iterative, deep research on any topic by combining search engines, web scraping, and large language models.  The goal of this repo is to provide the simplest implementation of a deep research agent - e.g. an agent that can refine its",
-     "stars": 19906,
+     "stars": 19915,
      "language": "TypeScript",
      "topics": [
       "agent",
@@ -1062,14 +1185,14 @@
       "research"
      ],
      "created_at": "2025-02-04",
-     "updated_at": "2026-11-15",
-     "delta": 1
+     "updated_at": "2026-11-23",
+     "delta": 9
     },
     {
      "full_name": "arc53/DocsGPT",
      "html_url": "https://github.com/arc53/DocsGPT",
      "description": "Private AI platform for agents, assistants and enterprise search. Built-in Agent Builder, Deep research, Document analysis, Multi-model support, and API connectivity for agents.",
-     "stars": 18375,
+     "stars": 18374,
      "language": "Python",
      "topics": [
       "agent-builder",
@@ -1094,25 +1217,25 @@
       "transformers"
      ],
      "created_at": "2023-02-02",
-     "updated_at": "2026-11-15",
-     "delta": 0
+     "updated_at": "2026-11-23",
+     "delta": -1
     },
     {
      "full_name": "WUBING2023/PaperSpine",
      "html_url": "https://github.com/WUBING2023/PaperSpine",
      "description": "Open-source AI for Science Skill for research agents. Review literature, run analyses, make scientific figures, and deliver editable papers from chat.",
-     "stars": 6310,
+     "stars": 6384,
      "language": "Python",
      "topics": [],
      "created_at": "2026-05-17",
-     "updated_at": "2026-11-16",
-     "delta": 2
+     "updated_at": "2026-11-23",
+     "delta": 74
     },
     {
      "full_name": "54yyyu/zotero-mcp",
      "html_url": "https://github.com/54yyyu/zotero-mcp",
      "description": "Zotero MCP: Connects your Zotero research library with Claude and other AI assistants via the Model Context Protocol to discuss papers, get summaries, analyze citations, and more.",
-     "stars": 5927,
+     "stars": 6030,
      "language": "Python",
      "topics": [
       "ai-agent",
@@ -1128,14 +1251,14 @@
       "zotero-plugin"
      ],
      "created_at": "2025-03-22",
-     "updated_at": "2026-11-16",
-     "delta": 6
+     "updated_at": "2026-11-22",
+     "delta": 103
     },
     {
      "full_name": "Leonxlnx/agentic-ai-prompt-research",
      "html_url": "https://github.com/Leonxlnx/agentic-ai-prompt-research",
      "description": "Research into how agentic AI coding assistants work. Reconstructed prompt patterns, agent coordination, and security classification",
-     "stars": 2572,
+     "stars": 2573,
      "language": "",
      "topics": [
       "agentic-ai",
@@ -1145,14 +1268,14 @@
       "system-prompts"
      ],
      "created_at": "2026-03-31",
-     "updated_at": "2026-11-16",
+     "updated_at": "2026-11-21",
      "delta": 1
     },
     {
      "full_name": "0xSteph/pentest-ai-agents",
      "html_url": "https://github.com/0xSteph/pentest-ai-agents",
      "description": "Turn Claude Code into your offensive security research assistant. Specialized AI subagents for authorized penetration testing plan engagements, analyze recon, research exploits, build detections, audit STIGs, and write reports.",
-     "stars": 2449,
+     "stars": 2487,
      "language": "Shell",
      "topics": [
       "ai-agents",
@@ -1175,14 +1298,14 @@
       "security-tools"
      ],
      "created_at": "2026-03-28",
-     "updated_at": "2026-11-16",
-     "delta": 3
+     "updated_at": "2026-11-23",
+     "delta": 38
     },
     {
      "full_name": "WenyuChiou/ai-research-skills",
      "html_url": "https://github.com/WenyuChiou/ai-research-skills",
      "description": "Universal SKILL.md catalog for research workflows: literature review, research design, project memory, manuscript writing, and cross-agent delegation for Claude Code, Codex, Gemini, Cursor, OpenClaw, and generic AI clients.",
-     "stars": 666,
+     "stars": 690,
      "language": "Python",
      "topics": [
       "academic-writing",
@@ -1207,14 +1330,14 @@
       "zotero"
      ],
      "created_at": "2026-04-25",
-     "updated_at": "2026-11-15",
-     "delta": 1
+     "updated_at": "2026-11-23",
+     "delta": 24
     },
     {
      "full_name": "harshaneel/humanize",
      "html_url": "https://github.com/harshaneel/humanize",
      "description": "Best static AI text humanizer. Two research-grounded LLM-agnostic skills that make AI writing sound human and relatable. Nine levers, 50+ peer-reviewed sources, 2024-2026 detection literature.",
-     "stars": 625,
+     "stars": 642,
      "language": "HTML",
      "topics": [
       "ai-content-detection",
@@ -1233,14 +1356,14 @@
       "text-humanizer"
      ],
      "created_at": "2026-05-26",
-     "updated_at": "2026-11-15",
-     "delta": 0
+     "updated_at": "2026-11-23",
+     "delta": 17
     },
     {
      "full_name": "khoj-ai/openpaper",
      "html_url": "https://github.com/khoj-ai/openpaper",
      "description": "Open Paper is a workbench for managing your research library. Read, annotate, and understand your papers all in one place. Use an AI assistant to conduct your literature review.",
-     "stars": 524,
+     "stars": 525,
      "language": "Python",
      "topics": [
       "ai",
@@ -1254,8 +1377,8 @@
       "research-paper"
      ],
      "created_at": "2025-03-22",
-     "updated_at": "2026-11-14",
-     "delta": 0
+     "updated_at": "2026-11-18",
+     "delta": 1
     }
    ],
    "new": [
@@ -1263,40 +1386,76 @@
      "full_name": "bis-med-it/marco-BIS",
      "html_url": "https://github.com/bis-med-it/marco-BIS",
      "description": "MaRCo@BIS — the MAcroeconometric Research Companion: An agentic-AI skill framework that provides a research assistant for macroeconometric analysis.",
-     "stars": 76,
+     "stars": 88,
      "language": "Python",
      "topics": [],
      "created_at": "2026-11-10",
-     "updated_at": "2026-11-16",
-     "delta": 3
+     "updated_at": "2026-11-22",
+     "delta": 12
     },
     {
-     "full_name": "pjmbatman/batang",
-     "html_url": "https://github.com/pjmbatman/batang",
-     "description": "One hub for battery research: 3,400 standardized cells, DFN/SPMe/Neural P2D simulation and no-code AI modeling on one schema, used interactively with Batangi, a research assistant, or by hand.",
-     "stars": 18,
+     "full_name": "420420skun-svg/Gemini-Pro-Release",
+     "html_url": "https://github.com/420420skun-svg/Gemini-Pro-Release",
+     "description": "Advanced AI assistant for writing, coding, research, content creation, and everyday productivity. Explore powerful AI capabilities in one convenient platform.",
+     "stars": 65,
+     "language": "",
+     "topics": [
+      "batchverification",
+      "free-ai-tool",
+      "free-gemini-api",
+      "gemini-",
+      "gemini-4-pro",
+      "gemini-free",
+      "gemini-free-tier",
+      "gemini-omni",
+      "gemini-pro",
+      "gemini-pro-1-5",
+      "gemini-pro-api",
+      "gemini-proxy",
+      "gemini-system",
+      "gemini-web",
+      "gemini-workspace",
+      "gemini3",
+      "google-ai-studio",
+      "google-gemini-ai",
+      "gpt4free-api"
+     ],
+     "created_at": "2026-11-17",
+     "updated_at": "2026-11-21",
+     "delta": 0
+    },
+    {
+     "full_name": "dryang21/Fundlark",
+     "html_url": "https://github.com/dryang21/Fundlark",
+     "description": "Find research funding, check official calls with your own AI assistant, and track applications in your browser.",
+     "stars": 36,
      "language": "Python",
      "topics": [
-      "battery",
-      "battery-data",
-      "battery-degradation",
-      "battery-simulation",
-      "deep-learning",
-      "dfn",
-      "digital-twin",
-      "electrochemistry",
-      "energy-storage",
-      "lithium-ion",
-      "machine-learning",
-      "mcp",
-      "no-code",
-      "p2d-model",
-      "pybamm",
-      "research-assistant",
-      "state-of-health"
+      "academia",
+      "academic-research",
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "fellowships",
+      "grant-search",
+      "grants",
+      "postdoc",
+      "research-funding"
      ],
-     "created_at": "2026-10-23",
-     "updated_at": "2026-11-13",
+     "created_at": "2026-11-08",
+     "updated_at": "2026-11-22",
+     "delta": 0
+    },
+    {
+     "full_name": "12asx/Local-first-AI-Research-Assistant",
+     "html_url": "https://github.com/12asx/Local-first-AI-Research-Assistant",
+     "description": "Local-First AI Research Assistant for Scientific Literature",
+     "stars": 33,
+     "language": "Python",
+     "topics": [],
+     "created_at": "2026-11-20",
+     "updated_at": "2026-11-21",
      "delta": 0
     }
    ]
@@ -1317,7 +1476,7 @@
      "full_name": "obra/superpowers",
      "html_url": "https://github.com/obra/superpowers",
      "description": "An agentic skills framework & software development methodology that works.",
-     "stars": 318132,
+     "stars": 324312,
      "language": "Shell",
      "topics": [
       "ai",
@@ -1330,14 +1489,14 @@
       "superpowers"
      ],
      "created_at": "2025-10-09",
-     "updated_at": "2026-11-16",
-     "delta": 213
+     "updated_at": "2026-11-23",
+     "delta": 6180
     },
     {
      "full_name": "Shubhamsaboo/awesome-llm-apps",
      "html_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
      "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-     "stars": 144776,
+     "stars": 145445,
      "language": "Python",
      "topics": [
       "agents",
@@ -1346,14 +1505,14 @@
       "rag"
      ],
      "created_at": "2024-04-29",
-     "updated_at": "2026-11-16",
-     "delta": 70
+     "updated_at": "2026-11-23",
+     "delta": 669
     },
     {
      "full_name": "JuliusBrussee/caveman",
      "html_url": "https://github.com/JuliusBrussee/caveman",
-     "description": "🪨 why use many token when few token do trick. Viral skill + proxy for coding agents that cuts 65% of tokens by talking like a caveman.",
-     "stars": 120506,
+     "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+     "stars": 122211,
      "language": "Go",
      "topics": [
       "ai",
@@ -1368,32 +1527,14 @@
       "tokens"
      ],
      "created_at": "2026-04-04",
-     "updated_at": "2026-11-16",
-     "delta": 139
-    },
-    {
-     "full_name": "addyosmani/agent-skills",
-     "html_url": "https://github.com/addyosmani/agent-skills",
-     "description": "Production-grade engineering skills for AI coding agents.",
-     "stars": 118007,
-     "language": "JavaScript",
-     "topics": [
-      "agent-skills",
-      "antigravity",
-      "claude-code",
-      "codex",
-      "cursor",
-      "skills"
-     ],
-     "created_at": "2026-02-15",
-     "updated_at": "2026-11-16",
-     "delta": 211
+     "updated_at": "2026-11-23",
+     "delta": 1705
     },
     {
      "full_name": "Leonxlnx/taste-skill",
      "html_url": "https://github.com/Leonxlnx/taste-skill",
      "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-     "stars": 116322,
+     "stars": 120232,
      "language": "JavaScript",
      "topics": [
       "agent-skills",
@@ -1409,14 +1550,32 @@
       "web-design"
      ],
      "created_at": "2026-02-19",
-     "updated_at": "2026-11-16",
-     "delta": 382
+     "updated_at": "2026-11-23",
+     "delta": 3910
+    },
+    {
+     "full_name": "addyosmani/agent-skills",
+     "html_url": "https://github.com/addyosmani/agent-skills",
+     "description": "Production-grade engineering skills for AI coding agents.",
+     "stars": 119823,
+     "language": "JavaScript",
+     "topics": [
+      "agent-skills",
+      "antigravity",
+      "claude-code",
+      "codex",
+      "cursor",
+      "skills"
+     ],
+     "created_at": "2026-02-15",
+     "updated_at": "2026-11-23",
+     "delta": 1816
     },
     {
      "full_name": "bytedance/deer-flow",
      "html_url": "https://github.com/bytedance/deer-flow",
      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-     "stars": 85378,
+     "stars": 85630,
      "language": "Python",
      "topics": [
       "agent",
@@ -1439,14 +1598,14 @@
       "typescript"
      ],
      "created_at": "2025-05-07",
-     "updated_at": "2026-11-16",
-     "delta": 12
+     "updated_at": "2026-11-23",
+     "delta": 252
     },
     {
      "full_name": "hesreallyhim/awesome-claude-code",
      "html_url": "https://github.com/hesreallyhim/awesome-claude-code",
      "description": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating",
-     "stars": 58098,
+     "stars": 58616,
      "language": "Python",
      "topics": [
       "agent-skills",
@@ -1470,14 +1629,14 @@
       "llm"
      ],
      "created_at": "2025-04-19",
-     "updated_at": "2026-11-16",
-     "delta": 40
+     "updated_at": "2026-11-23",
+     "delta": 518
     },
     {
      "full_name": "dipakkr/awesome-ai-engineering",
      "html_url": "https://github.com/dipakkr/awesome-ai-engineering",
      "description": "🚀 A curated collection of AI engineering resources, roadmaps, tools, and projects covering LLMs, RAG, AI Agents, MCP, fine-tuning, evaluations, and production AI systems.",
-     "stars": 22573,
+     "stars": 22614,
      "language": "",
      "topics": [
       "agentic-ai",
@@ -1501,14 +1660,14 @@
       "rag"
      ],
      "created_at": "2018-09-17",
-     "updated_at": "2026-11-16",
-     "delta": 1
+     "updated_at": "2026-11-23",
+     "delta": 41
     },
     {
      "full_name": "kyrolabs/awesome-langchain",
      "html_url": "https://github.com/kyrolabs/awesome-langchain",
      "description": "😎 Awesome list of tools and projects with the awesome LangChain framework",
-     "stars": 9598,
+     "stars": 9602,
      "language": "",
      "topics": [
       "ai",
@@ -1518,14 +1677,14 @@
       "llm"
      ],
      "created_at": "2023-02-28",
-     "updated_at": "2026-11-16",
-     "delta": 1
+     "updated_at": "2026-11-22",
+     "delta": 4
     },
     {
      "full_name": "georgezouq/awesome-ai-in-finance",
      "html_url": "https://github.com/georgezouq/awesome-ai-in-finance",
      "description": "🔬 A curated list of awesome LLMs & deep learning strategies & tools in financial market.",
-     "stars": 6759,
+     "stars": 6781,
      "language": "",
      "topics": [
       "analysis",
@@ -1542,8 +1701,8 @@
       "technology-analysis"
      ],
      "created_at": "2018-08-29",
-     "updated_at": "2026-11-16",
-     "delta": 3
+     "updated_at": "2026-11-22",
+     "delta": 22
     }
    ],
    "new": [
@@ -1551,18 +1710,18 @@
      "full_name": "benjitaylor/skills",
      "html_url": "https://github.com/benjitaylor/skills",
      "description": "Skills for AI coding agents.",
-     "stars": 3375,
+     "stars": 4017,
      "language": "TypeScript",
      "topics": [],
      "created_at": "2026-10-26",
-     "updated_at": "2026-11-16",
-     "delta": 31
+     "updated_at": "2026-11-23",
+     "delta": 642
     },
     {
      "full_name": "DenisSergeevitch/ex-ussr-kinship-research",
      "html_url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
      "description": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.",
-     "stars": 2543,
+     "stars": 2737,
      "language": "Python",
      "topics": [
       "agent-skills",
@@ -1575,61 +1734,36 @@
       "ussr"
      ],
      "created_at": "2026-10-25",
-     "updated_at": "2026-11-16",
-     "delta": 23
+     "updated_at": "2026-11-23",
+     "delta": 194
     },
     {
      "full_name": "andyhuo520/digital-human-koubo",
      "html_url": "https://github.com/andyhuo520/digital-human-koubo",
      "description": "AI digital-human talking-head videos from one photo: Renoise MCP generation + 5 editing styles + 48 creator-grade packaging components. Agent skill for Claude Code / Codex / OpenClaw / WorkBuddy …",
-     "stars": 2000,
+     "stars": 2080,
      "language": "TypeScript",
      "topics": [],
      "created_at": "2026-10-26",
-     "updated_at": "2026-11-16",
-     "delta": 9
+     "updated_at": "2026-11-23",
+     "delta": 80
     },
     {
      "full_name": "konlu/story-studio",
      "html_url": "https://github.com/konlu/story-studio",
      "description": "从选题到剪映草稿的一站式 AI 短视频内容创作 Agent Skill",
-     "stars": 1102,
+     "stars": 1230,
      "language": "Python",
      "topics": [],
      "created_at": "2026-10-26",
-     "updated_at": "2026-11-16",
-     "delta": 4
-    },
-    {
-     "full_name": "huaxialucaicaizi/ai-startup-skills",
-     "html_url": "https://github.com/huaxialucaicaizi/ai-startup-skills",
-     "description": "创业公司做 AI 产品的 7 步 Agent Skill 合集：验证 → BP → 政策 → 路演 → 获客 → 定价 → 注册。",
-     "stars": 928,
-     "language": "Python",
-     "topics": [
-      "agent-skills",
-      "ai",
-      "business-plan",
-      "claude-code",
-      "codex",
-      "cursor",
-      "entrepreneurship",
-      "growth",
-      "mvp-validation",
-      "one-person-company",
-      "openai",
-      "pricing",
-      "startup"
-     ],
-     "created_at": "2026-10-22",
-     "updated_at": "2026-11-15",
-     "delta": 2
+     "updated_at": "2026-11-22",
+     "delta": 128
     },
     {
      "full_name": "Dodaios/ste80-humanizer",
      "html_url": "https://github.com/Dodaios/ste80-humanizer",
      "description": "STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared.",
-     "stars": 700,
+     "stars": 1090,
      "language": "Python",
      "topics": [
       "agent-skills",
@@ -1648,11 +1782,31 @@
       "writing"
      ],
      "created_at": "2026-11-09",
-     "updated_at": "2026-11-16",
-     "delta": 32
+     "updated_at": "2026-11-23",
+     "delta": 390
+    },
+    {
+     "full_name": "boringmarketer/boring-marketing-skills",
+     "html_url": "https://github.com/boringmarketer/boring-marketing-skills",
+     "description": "32 free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email and content, plus a deep local-business pack. MIT.",
+     "stars": 799,
+     "language": "Python",
+     "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "copywriting",
+      "local-seo",
+      "marketing",
+      "seo"
+     ],
+     "created_at": "2026-11-16",
+     "updated_at": "2026-11-23",
+     "delta": 0
     }
    ]
   }
  ],
- "draft_file": "drafts/ai-radar-2026-W47.md"
+ "draft_file": "drafts/ai-radar-2026-W48.md"
 }
