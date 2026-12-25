@@ -136,14 +136,12 @@ def repo_card(r):
     lang = f'<span class="chip lang">{esc(r["language"])}</span>' if r["language"] else ""
     topics = "".join(f'<span class="chip">{esc(t)}</span>' for t in r["topics"][:4])
     desc = esc(r["description"]) or "<em>（無描述）</em>"
-    return f"""<a class="card" href="{esc(r['html_url'])}" target="_blank" rel="noopener">
+    return f"""<a class="card" data-stars="{r['stars']}" data-delta="{delta}" href="{esc(r['html_url'])}" target="_blank" rel="noopener">
   <div class="card-head">
     <span class="repo-name">{esc(r['full_name'])}</span>
-    <span class="stars">⭐ {fmt_stars(r['stars'])}</span>
   </div>
-  {delta_html}
   <p class="desc">{desc}</p>
-  <div class="chips">{lang}{topics}</div>
+  <div class="chips"><strong>星數 {r['stars']:,}</strong>{delta_html}{lang}{topics}</div>
 </a>"""
 
 
@@ -151,22 +149,22 @@ def build_site(cfg, data):
     gen = data["generated_at"]
     total = sum(len(c["top"]) + len(c["new"]) for c in data["categories"])
     nav = "".join(
-        f'<a class="pill" href="#{c["id"]}">{c["icon"]} {esc(c["name"])}</a>' for c in data["categories"]
+        f'<option value="{c["id"]}">{esc(c["name"])}</option>' for c in data["categories"]
     )
     sections = []
     for c in data["categories"]:
         top_cards = "".join(repo_card(r) for r in c["top"]) or '<p class="empty">本週無符合門檻的熱門專案</p>'
         new_cards = "".join(repo_card(r) for r in c["new"]) or '<p class="empty">近 30 天暫無符合門檻的新星</p>'
         sections.append(f"""<section id="{c['id']}" class="cat">
-  <h2><span class="cat-icon">{c['icon']}</span>{esc(c['name'])}</h2>
+  <h2>{esc(c['name'])}</h2>
   <p class="cat-desc">{esc(c['desc'])}</p>
-  <h3>🔥 長青熱門</h3>
+  <h3>長青熱門</h3>
   <div class="grid">{top_cards}</div>
-  <h3>🆕 近 30 天新星</h3>
+  <h3>近 30 天新星</h3>
   <div class="grid">{new_cards}</div>
 </section>""")
     draft = data.get("draft_file", "")
-    draft_html = f'<a class="draft-link" href="{esc(draft)}" target="_blank" rel="noopener">📄 本週週報草稿</a>' if draft else ""
+    draft_html = f'<a class="draft-link" href="{esc(draft)}" target="_blank" rel="noopener">本週週報草稿</a>' if draft else ""
     html = SITE_TEMPLATE
     for k, v in {
         "@@SITE_NAME@@": esc(cfg["site_name"]),
@@ -227,72 +225,107 @@ SITE_TEMPLATE = """<!DOCTYPE html>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>@@SITE_NAME@@｜每週精選 GitHub AI 專案</title>
-<meta name="description" content="每週自動掃描 GitHub，把最實用、最新、最多星星的 AI 專案分門別類：影片和音樂、AI Agent、寫小說和故事、AI 文獻探討、實用 AI 最新技能。">
+<meta name="description" content="每週一 08:00 自動更新。每週自動掃描 GitHub，把最實用、最新、最多星星的 AI 專案分門別類：影片和音樂、AI Agent、寫小說和故事、AI 文獻探討、實用 AI 最新技能。">
+<link rel="icon" href="data:,">
 <style>
-:root{--ink:#1f2328;--muted:#667085;--bg:#f7f5f0;--card:#ffffff;--line:#e7e2d8;--accent:#c2410c;--accent-soft:#fff1e8;--up:#15803d}
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-header{border-bottom:1px solid var(--line);background:linear-gradient(180deg,#fffdf8, var(--bg))}
-.badge{display:inline-block;background:var(--accent-soft);color:var(--accent);font-size:.8rem;font-weight:600;padding:4px 12px;border-radius:999px;margin:32px 0 12px}
-h1{font-size:2rem;letter-spacing:.02em}
-.sub{color:var(--muted);margin:8px 0 20px;max-width:640px}
-.stats{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:24px}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 16px;font-size:.88rem;color:var(--muted)}
-.stat b{color:var(--ink);font-size:1.05rem}
-nav{display:flex;flex-wrap:wrap;gap:10px;padding-bottom:28px}
-.pill{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 16px;text-decoration:none;color:var(--ink);font-size:.92rem;transition:.15s}
-.pill:hover{border-color:var(--accent);color:var(--accent)}
-section.cat{padding:36px 0 8px;border-top:1px dashed var(--line);margin-top:28px}
-h2{font-size:1.5rem;display:flex;align-items:center;gap:10px}
-.cat-icon{font-size:1.4rem}
-.cat-desc{color:var(--muted);margin:4px 0 18px}
-h3{font-size:1rem;color:var(--accent);margin:22px 0 12px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;display:block;text-decoration:none;color:inherit;transition:.15s;position:relative}
-.card:hover{border-color:var(--accent);box-shadow:0 4px 14px rgba(194,65,12,.08);transform:translateY(-2px)}
-.card-head{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
-.repo-name{font-weight:700;font-size:.95rem;word-break:break-all}
-.repo-name::first-letter{color:var(--accent)}
-.stars{white-space:nowrap;font-size:.85rem;color:#92400e;font-weight:600}
-.delta{position:absolute;top:14px;right:14px;font-size:.72rem;font-weight:700}
-.card-head{padding-right:64px}
-.delta.up{color:var(--up)}
-.delta.down{color:#b91c1c}
-.desc{font-size:.86rem;color:var(--muted);margin:8px 0 10px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.chips{display:flex;flex-wrap:wrap;gap:6px}
-.chip{font-size:.72rem;background:#f1efe9;border-radius:6px;padding:2px 8px;color:#55503f}
-.chip.lang{background:#e8eefc;color:#1d4ed8;font-weight:600}
-.empty{color:var(--muted);font-size:.9rem;padding:8px 0}
-.draft-box{margin:40px 0;background:var(--accent-soft);border:1px solid #f5cdb5;border-radius:12px;padding:20px;text-align:center}
-.draft-link{color:var(--accent);font-weight:700;text-decoration:none;font-size:1.02rem}
-.draft-link:hover{text-decoration:underline}
-footer{border-top:1px solid var(--line);margin-top:48px;padding:28px 0 48px;color:var(--muted);font-size:.85rem;text-align:center}
-footer a{color:var(--accent);text-decoration:none}
-@media (max-width:640px){h1{font-size:1.5rem}.grid{grid-template-columns:1fr}}
+*{box-sizing:border-box}
+body{margin:0;background:#f6f5ee;color:#162e32;font:20px/1.6 system-ui,sans-serif;overflow-wrap:anywhere}
+.wrap{width:min(90%,1640px);margin:auto}
+header{background:linear-gradient(105deg,#09242b,#114849);color:white;border-top:6px solid #efae52;padding:2em 0}
+.banner{display:grid;grid-template-columns:3fr 2fr;align-items:center;gap:6%}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(42px,4.3vw,82px);letter-spacing:.025em}
+time,strong,.up{color:#9d4308}
+time{display:block;color:#ffd08c;font-weight:700}
+.stats{color:#c5e6de;margin-top:1em}
+#chart{height:160px;display:flex;align-items:end;gap:3px;border-bottom:1px solid #83c3b5}
+#chart i{flex:1;background:linear-gradient(#ffcd7c,#d08b44);transition:height .45s}
+.filters{display:grid;grid-template-columns:2fr 1fr 1fr auto;gap:12px;padding:1.3em 0}
+input,select,button{font:inherit;color:inherit;min-width:0;min-height:52px;border-radius:5px;border:1px solid #869998;background:white;padding:0 .75em}
+button{background:#0a5454;color:white;cursor:pointer}
+:focus-visible{outline:3px solid #c36311;outline-offset:3px}
+:focus:not(:focus-visible){outline:none}
+output{display:block;border-bottom:2px solid #123a3c;padding-bottom:.6em}
+h2{font-size:2em;margin-top:.6em}
+h3{margin:1em 0 .4em;color:#12645d}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 3em}
+a{color:#085b59}
+.card{padding:1.2em 0;border-top:1px solid #a3b6b1;text-decoration:none;color:inherit;transition:background .25s}
+.card:hover{background:#e6eee7}
+.repo-name{font-size:1.25em;font-weight:750;color:#075954}
+.desc{margin:.55em 0;max-width:42em}
+.chips{display:flex;gap:.25em .85em;flex-wrap:wrap;color:#446368}
+.chip{min-width:0}
+.lang{font-weight:bold}
+footer,.draft-box{text-align:center;padding:2em 0}
+footer{background:#09242b;color:white}
+footer a{color:#ffce89}
+@media(max-width:840px){
+body{font-size:16px}.banner,.grid{display:block}figure{display:none}
+header{padding:1em 0}.filters{grid-template-columns:1fr 1fr;gap:8px}
+input{grid-column:1/-1}button{grid-column:1/-1}
+input,select,button{min-height:46px}
+h1{font-size:clamp(29px,9vw,48px)}h2{font-size:1.65em}
+}
+@media(prefers-reduced-motion:no-preference){.grid:not([hidden]){animation:reveal .25s ease-out}@keyframes reveal{from{opacity:.45;transform:translateY(5px)}}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
-<header><div class="wrap">
-<span class="badge">🛰 每週一 08:00 自動更新</span>
+<header><div class="wrap banner"><div>
+<time>更新時間　@@GEN@@</time>
 <h1>@@SITE_NAME@@</h1>
-<p class="sub">每週自動掃描 GitHub，把最實用、最新、最多星星的 AI 專案分門別類。一頁滑完，不用註冊、不用錢。</p>
-<div class="stats">
-<span class="stat">收錄專案 <b>@@TOTAL@@</b></span>
-<span class="stat">分類 <b>@@CATS@@</b></span>
-<span class="stat">更新時間 <b>@@GEN@@</b></span>
-<span class="stat">資料來源 <b>GitHub Search API</b></span>
-</div>
-<nav>@@NAV@@</nav>
+<p>每週一 08:00 自動更新。每週自動掃描 GitHub，把最實用、最新、最多星星的 AI 專案分門別類。一頁滑完，不用註冊、不用錢。</p>
+<p class="stats">收錄 @@TOTAL@@ 筆　／　@@CATS@@ 個分類　／　GitHub Search API</p>
+</div><figure><div id="chart" aria-hidden="true"></div><figcaption>各筆星數 · 依畫面順序，對數刻度</figcaption></figure>
 </div></header>
 <main class="wrap">
+<div class="filters">
+<input type="search" placeholder="搜尋專案、用途或標籤" aria-label="搜尋專案">
+<select id="category" aria-label="分類"><option value="">全部分類</option>@@NAV@@</select>
+<select id="sort" aria-label="各組排序"><option value="">原始順序</option><option value="stars">星數最高</option><option value="delta">本週增星</option></select>
+<button>重設</button></div>
+<output aria-live="polite"></output>
 @@SECTIONS@@
 <div class="draft-box">@@DRAFT@@</div>
 </main>
 <footer><div class="wrap">
 <p>由 <a href="@@AUTHOR_URL@@" target="_blank" rel="noopener">@@AUTHOR@@</a> 維護｜<a href="@@REPO@@" target="_blank" rel="noopener">GitHub 原始碼</a>｜本頁每週由 GitHub Actions 自動產生</p>
 <p>星數變化 ▲ 為本週增加。收錄不代表背書，好用不好用，用了才知道。</p>
+<p><a href="https://vocus.cc/user/@iiStone">作者：石頭哥｜方格子</a></p>
 </div></footer>
+<script>
+const get = s => document.querySelector(s)
+const query=get('input'), category=get('#category'), sort=get('#sort')
+const grids=[...document.querySelectorAll('.grid')].map(grid=>({
+  grid, cards:[...grid.querySelectorAll('.card')], section:grid.closest('section')
+}))
+const peak=Math.log1p(Math.max(1,...grids.flatMap(g=>g.cards.map(c=>Number(c.dataset.stars)))))
+const bars=grids.flatMap(g=>g.cards).map(()=>get('#chart').appendChild(document.createElement('i')))
+function update(){
+  const visible=[]
+  for(const {grid,cards,section} of grids){
+    section.hidden=!!category.value && section.id!==category.value
+    const ordered=cards.slice()
+    if(sort.value) ordered.sort((a,b)=>b.dataset[sort.value]-a.dataset[sort.value])
+    let count=0
+    for(const card of ordered){
+      grid.append(card)
+      card.hidden=!card.textContent.toLowerCase().includes(query.value.trim().toLowerCase())
+      if(!section.hidden && !card.hidden){visible.push(Number(card.dataset.stars));count++}
+    }
+    grid.hidden=grid.previousElementSibling.hidden=!count && !!(cards.length || query.value)
+  }
+  for(const section of document.querySelectorAll('section')){
+    if(!section.querySelector('.grid:not([hidden])')) section.hidden=true
+  }
+  bars.forEach((bar,i)=>bar.style.height=100*Math.log1p(visible[i]||0)/peak+'%')
+  get('output').textContent=visible.length ? '符合 '+visible.length+' 筆　／　依分類與榜單分組排序' : '找不到符合的專案，請換個關鍵字或重設。'
+}
+for(const field of [query,category,sort]) field.oninput=update
+get('button').onclick=()=>{query.value=category.value=sort.value='';update();query.focus()}
+update()
+</script>
 </body>
 </html>
 """
@@ -303,6 +336,13 @@ def main():
     if not cfg.get("categories"):
         print("設定檔 config/categories.json 遺失或為空", flush=True)
         sys_exit(1)
+    import sys
+    if sys.argv[1:] == ["--render-only"]:
+        with open(REPOS_PATH, encoding="utf-8") as source:
+            page = build_site(cfg, json.load(source))
+        with open(INDEX_PATH, "w", encoding="utf-8") as output:
+            output.write(page)
+        return
     new_since = (datetime.date.today() - datetime.timedelta(days=30)).isoformat()
     print(f"抓取門檻：近 30 天（created:>{new_since}）", flush=True)
 
