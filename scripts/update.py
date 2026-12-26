@@ -306,7 +306,7 @@ figcaption{color:#c5e6de}
 <footer><div class="wrap">
 <p>由 <a href="@@AUTHOR_URL@@" target="_blank" rel="noopener">@@AUTHOR@@</a> 維護｜<a href="@@REPO@@" target="_blank" rel="noopener">GitHub 原始碼</a>｜本頁每週由 GitHub Actions 自動產生</p>
 <p>星數變化 ▲ 為本週增加。收錄不代表背書，好用不好用，用了才知道。</p>
-<p><a href="https://vocus.cc/user/@iiStone">作者：石頭哥｜方格子</a></p>
+<p><a href="https://vocus.cc/user/@iiStone">創作者：石頭哥/元智DBA博士生</a></p>
 </div></footer>
 <script>
 const get = s => document.querySelector(s)
